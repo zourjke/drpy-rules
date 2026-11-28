@@ -1,5 +1,5 @@
 # drpy-node DIRECT (Clash/ClashMeta rule-provider)
-# Updated: 2026-11-28 04:08:42
+# Updated: 2026-11-29 04:08:12
 # Counts: DIRECT=681
 
 payload:
@@ -66,7 +66,6 @@ payload:
   - DOMAIN-SUFFIX,api.mail.tm
   - DOMAIN-SUFFIX,api.march24168.online
   - DOMAIN-SUFFIX,api.nn.ci
-  - DOMAIN-SUFFIX,api.rmedphk.com
   - DOMAIN-SUFFIX,api.sorani.cc
   - DOMAIN-SUFFIX,api.tmdb.org
   - DOMAIN-SUFFIX,api.umygrx3.com
@@ -109,7 +108,6 @@ payload:
   - DOMAIN-SUFFIX,bts-image.xyzcdn.net
   - DOMAIN-SUFFIX,bunny-wp-pullzone-evkkaifpq7.b-cdn.net
   - DOMAIN-SUFFIX,bunny-wp-pullzone-vmsonbke3o.b-cdn.net
-  - DOMAIN-SUFFIX,bus.p2vbviehb.cc
   - DOMAIN-SUFFIX,c.y.qq.com
   - DOMAIN-SUFFIX,cam4-hls.xcdnpro.com
   - DOMAIN-SUFFIX,catembylegacy.fastcdn.dpdns.org
@@ -558,6 +556,7 @@ payload:
   - DOMAIN-SUFFIX,vod2.maowushi.com
   - DOMAIN-SUFFIX,vres.4dhr7x.com
   - DOMAIN-SUFFIX,vv.jisuzyv.com
+  - DOMAIN-SUFFIX,wanwuu.com
   - DOMAIN-SUFFIX,wanwuu.github.io
   - DOMAIN-SUFFIX,wanwuu.pages.dev
   - DOMAIN-SUFFIX,webapi.115.com
@@ -590,6 +589,7 @@ payload:
   - DOMAIN-SUFFIX,www.dsd900.com
   - DOMAIN-SUFFIX,www.dsd900.lol
   - DOMAIN-SUFFIX,www.dyg123.net
+  - DOMAIN-SUFFIX,www.eporner.com
   - DOMAIN-SUFFIX,www.free4kporn.com
   - DOMAIN-SUFFIX,www.fullhd.to
   - DOMAIN-SUFFIX,www.guangyapan.com
