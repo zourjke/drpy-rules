@@ -1,6 +1,6 @@
 # drpy-node DIRECT (Clash/ClashMeta rule-provider)
-# Updated: 2026-11-30 04:08:35
-# Counts: DIRECT=670
+# Updated: 2026-12-01 04:08:36
+# Counts: DIRECT=668
 
 payload:
   - DOMAIN-SUFFIX,0img.hitv.com
@@ -178,7 +178,6 @@ payload:
   - DOMAIN-SUFFIX,eliteres.fanruan.com
   - DOMAIN-SUFFIX,eu7tu.shuma5588.com
   - DOMAIN-SUFFIX,fanqienovel.com
-  - DOMAIN-SUFFIX,fashpi.asmr-eu.fyi
   - DOMAIN-SUFFIX,feikuai.in
   - DOMAIN-SUFFIX,fengbao13.com
   - DOMAIN-SUFFIX,fffgood.com
@@ -349,6 +348,7 @@ payload:
   - DOMAIN-SUFFIX,new.niaopic.com
   - DOMAIN-SUFFIX,new.strah.tv
   - DOMAIN-SUFFIX,nnyy.la
+  - DOMAIN-SUFFIX,novel.snssdk.com
   - DOMAIN-SUFFIX,obs.3688baihuo.com
   - DOMAIN-SUFFIX,okteve.com
   - DOMAIN-SUFFIX,ottphoto.daoran.tv
@@ -550,7 +550,6 @@ payload:
   - DOMAIN-SUFFIX,vod2.maowushi.com
   - DOMAIN-SUFFIX,vres.4dhr7x.com
   - DOMAIN-SUFFIX,vv.jisuzyv.com
-  - DOMAIN-SUFFIX,wanwuu.com
   - DOMAIN-SUFFIX,wanwuu.github.io
   - DOMAIN-SUFFIX,wanwuu.pages.dev
   - DOMAIN-SUFFIX,webapi.115.com
@@ -634,7 +633,6 @@ payload:
   - DOMAIN-SUFFIX,www.zpcxb.com
   - DOMAIN-SUFFIX,wx2.sinaimg.cn
   - DOMAIN-SUFFIX,wzzqlm.erbaiwulaoge.com
-  - DOMAIN-SUFFIX,x-novel.com
   - DOMAIN-SUFFIX,x0j1b8o6e9l2b3.com
   - DOMAIN-SUFFIX,xbo.xn--fhqv92p.com
   - DOMAIN-SUFFIX,xbo.xn--kcrp02i.com
