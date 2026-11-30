@@ -1,6 +1,6 @@
 # drpy-node 源站分流规则 (QuantumultX)
-# 更新时间: 2026-11-30 04:08:35
-# 统计: DIRECT=670, PROXY=78
+# 更新时间: 2026-12-01 04:08:36
+# 统计: DIRECT=668, PROXY=84
 
 # 需要代理的域名
 HOST-SUFFIX,123av.com,PROXY
@@ -15,6 +15,7 @@ HOST-SUFFIX,91shenshi.com,PROXY
 HOST-SUFFIX,a.91kp.net,PROXY
 HOST-SUFFIX,ai.dramarush.tv,PROXY
 HOST-SUFFIX,alter.tkxohouk.cc,PROXY
+HOST-SUFFIX,api.ok.ru,PROXY
 HOST-SUFFIX,api.xinlangapi.com,PROXY
 HOST-SUFFIX,api1.cszmys.com,PROXY
 HOST-SUFFIX,assure.tkxohouk.cc,PROXY
@@ -22,6 +23,7 @@ HOST-SUFFIX,bad.news,PROXY
 HOST-SUFFIX,beeg.com,PROXY
 HOST-SUFFIX,broken.tkxohouk.cc,PROXY
 HOST-SUFFIX,chaturbate.com,PROXY
+HOST-SUFFIX,cloudflare-dns.com,PROXY
 HOST-SUFFIX,cn.xhamster.com,PROXY
 HOST-SUFFIX,encrypted-tbn0.gstatic.com,PROXY
 HOST-SUFFIX,gapi0320.3njzmrx1.com,PROXY
@@ -57,10 +59,13 @@ HOST-SUFFIX,video.beeg.com,PROXY
 HOST-SUFFIX,videos1.cszmys.com,PROXY
 HOST-SUFFIX,vpnpick.com,PROXY
 HOST-SUFFIX,whos.tv,PROXY
+HOST-SUFFIX,www.4kcz.com,PROXY
+HOST-SUFFIX,www.4kvm.org,PROXY
 HOST-SUFFIX,www.51papaya.com,PROXY
 HOST-SUFFIX,www.bttwo.net,PROXY
 HOST-SUFFIX,www.dsd.com.se,PROXY
 HOST-SUFFIX,www.dycg66.com,PROXY
+HOST-SUFFIX,www.eporner.com,PROXY
 HOST-SUFFIX,www.google.com,PROXY
 HOST-SUFFIX,www.haijiao.com,PROXY
 HOST-SUFFIX,www.ho5ho.com,PROXY
@@ -74,6 +79,7 @@ HOST-SUFFIX,www.uaa.com,PROXY
 HOST-SUFFIX,www.uaa001.com,PROXY
 HOST-SUFFIX,www.xsnvshen.com,PROXY
 HOST-SUFFIX,www.xvideos.com,PROXY
+HOST-SUFFIX,x-novel.com,PROXY
 HOST-SUFFIX,xhamster.com,PROXY
 HOST-SUFFIX,xiaoyakankan.com,PROXY
 HOST-SUFFIX,z9f8y.com,PROXY
@@ -261,7 +267,6 @@ HOST-SUFFIX,eldtbz.com,DIRECT
 HOST-SUFFIX,eliteres.fanruan.com,DIRECT
 HOST-SUFFIX,eu7tu.shuma5588.com,DIRECT
 HOST-SUFFIX,fanqienovel.com,DIRECT
-HOST-SUFFIX,fashpi.asmr-eu.fyi,DIRECT
 HOST-SUFFIX,feikuai.in,DIRECT
 HOST-SUFFIX,fengbao13.com,DIRECT
 HOST-SUFFIX,fffgood.com,DIRECT
@@ -432,6 +437,7 @@ HOST-SUFFIX,mvp.desirewf.cc,DIRECT
 HOST-SUFFIX,new.niaopic.com,DIRECT
 HOST-SUFFIX,new.strah.tv,DIRECT
 HOST-SUFFIX,nnyy.la,DIRECT
+HOST-SUFFIX,novel.snssdk.com,DIRECT
 HOST-SUFFIX,obs.3688baihuo.com,DIRECT
 HOST-SUFFIX,okteve.com,DIRECT
 HOST-SUFFIX,ottphoto.daoran.tv,DIRECT
@@ -633,7 +639,6 @@ HOST-SUFFIX,vod2.bdzybf11.com,DIRECT
 HOST-SUFFIX,vod2.maowushi.com,DIRECT
 HOST-SUFFIX,vres.4dhr7x.com,DIRECT
 HOST-SUFFIX,vv.jisuzyv.com,DIRECT
-HOST-SUFFIX,wanwuu.com,DIRECT
 HOST-SUFFIX,wanwuu.github.io,DIRECT
 HOST-SUFFIX,wanwuu.pages.dev,DIRECT
 HOST-SUFFIX,webapi.115.com,DIRECT
@@ -717,7 +722,6 @@ HOST-SUFFIX,www.youku.com,DIRECT
 HOST-SUFFIX,www.zpcxb.com,DIRECT
 HOST-SUFFIX,wx2.sinaimg.cn,DIRECT
 HOST-SUFFIX,wzzqlm.erbaiwulaoge.com,DIRECT
-HOST-SUFFIX,x-novel.com,DIRECT
 HOST-SUFFIX,x0j1b8o6e9l2b3.com,DIRECT
 HOST-SUFFIX,xbo.xn--fhqv92p.com,DIRECT
 HOST-SUFFIX,xbo.xn--kcrp02i.com,DIRECT
