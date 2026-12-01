@@ -1,6 +1,6 @@
 # drpy-node DIRECT (Clash/ClashMeta rule-provider)
-# Updated: 2026-12-01 04:08:36
-# Counts: DIRECT=668
+# Updated: 2026-12-01 20:44:41
+# Counts: DIRECT=669
 
 payload:
   - DOMAIN-SUFFIX,0img.hitv.com
@@ -480,6 +480,7 @@ payload:
   - DOMAIN-SUFFIX,svip.ryiplay18.com
   - DOMAIN-SUFFIX,svip.ryplay14.com
   - DOMAIN-SUFFIX,sysu.bnmdquasi.cc
+  - DOMAIN-SUFFIX,szqrk.com
   - DOMAIN-SUFFIX,t0.97img.com
   - DOMAIN-SUFFIX,t27.cdn2020.com
   - DOMAIN-SUFFIX,t4.wnimg2.cfd
