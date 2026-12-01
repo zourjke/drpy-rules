@@ -1,6 +1,6 @@
 # drpy-node 源站分流规则 (QuantumultX)
-# 更新时间: 2026-12-01 04:08:36
-# 统计: DIRECT=668, PROXY=84
+# 更新时间: 2026-12-01 20:44:41
+# 统计: DIRECT=669, PROXY=84
 
 # 需要代理的域名
 HOST-SUFFIX,123av.com,PROXY
@@ -569,6 +569,7 @@ HOST-SUFFIX,svip.feifei-play.com,DIRECT
 HOST-SUFFIX,svip.ryiplay18.com,DIRECT
 HOST-SUFFIX,svip.ryplay14.com,DIRECT
 HOST-SUFFIX,sysu.bnmdquasi.cc,DIRECT
+HOST-SUFFIX,szqrk.com,DIRECT
 HOST-SUFFIX,t0.97img.com,DIRECT
 HOST-SUFFIX,t27.cdn2020.com,DIRECT
 HOST-SUFFIX,t4.wnimg2.cfd,DIRECT
