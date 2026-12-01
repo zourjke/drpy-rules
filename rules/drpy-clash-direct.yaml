@@ -1,6 +1,6 @@
 # drpy-node DIRECT (Clash/ClashMeta rule-provider)
-# Updated: 2026-12-01 20:44:41
-# Counts: DIRECT=669
+# Updated: 2026-12-02 04:08:40
+# Counts: DIRECT=673
 
 payload:
   - DOMAIN-SUFFIX,0img.hitv.com
@@ -178,6 +178,7 @@ payload:
   - DOMAIN-SUFFIX,eliteres.fanruan.com
   - DOMAIN-SUFFIX,eu7tu.shuma5588.com
   - DOMAIN-SUFFIX,fanqienovel.com
+  - DOMAIN-SUFFIX,fashpi.asmr-eu.fyi
   - DOMAIN-SUFFIX,feikuai.in
   - DOMAIN-SUFFIX,fengbao13.com
   - DOMAIN-SUFFIX,fffgood.com
@@ -394,6 +395,7 @@ payload:
   - DOMAIN-SUFFIX,pic.cdn.drama.9ddm.com
   - DOMAIN-SUFFIX,pic.gyezbp.cn
   - DOMAIN-SUFFIX,pic.imgdb.cn
+  - DOMAIN-SUFFIX,pic.lzzypic.com
   - DOMAIN-SUFFIX,pic.rmb.bdstatic.com
   - DOMAIN-SUFFIX,pic.ry-pic.com
   - DOMAIN-SUFFIX,pic.youkupic.com
@@ -634,6 +636,7 @@ payload:
   - DOMAIN-SUFFIX,www.zpcxb.com
   - DOMAIN-SUFFIX,wx2.sinaimg.cn
   - DOMAIN-SUFFIX,wzzqlm.erbaiwulaoge.com
+  - DOMAIN-SUFFIX,x-novel.com
   - DOMAIN-SUFFIX,x0j1b8o6e9l2b3.com
   - DOMAIN-SUFFIX,xbo.xn--fhqv92p.com
   - DOMAIN-SUFFIX,xbo.xn--kcrp02i.com
@@ -651,6 +654,7 @@ payload:
   - DOMAIN-SUFFIX,xmu.ezgdtehh.com
   - DOMAIN-SUFFIX,xmu.gpcqqmsof.cc
   - DOMAIN-SUFFIX,xqjzvcvt.top
+  - DOMAIN-SUFFIX,xrpm.eu.cc
   - DOMAIN-SUFFIX,xsayang.fun
   - DOMAIN-SUFFIX,xtoey0-1751-ppp.oss-accelerate.aliyuncs.com
   - DOMAIN-SUFFIX,xwang06.com
