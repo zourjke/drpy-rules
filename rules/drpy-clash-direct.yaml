@@ -1,6 +1,6 @@
 # drpy-node DIRECT (Clash/ClashMeta rule-provider)
-# Updated: 2026-12-02 04:08:40
-# Counts: DIRECT=673
+# Updated: 2026-12-03 04:08:10
+# Counts: DIRECT=670
 
 payload:
   - DOMAIN-SUFFIX,0img.hitv.com
@@ -51,7 +51,6 @@ payload:
   - DOMAIN-SUFFIX,api-ks.wtzw.com
   - DOMAIN-SUFFIX,api-read.qmplaylet.com
   - DOMAIN-SUFFIX,api-store.qmplaylet.com
-  - DOMAIN-SUFFIX,api.6a7nnf7.com
   - DOMAIN-SUFFIX,api.asmrpleasure.com
   - DOMAIN-SUFFIX,api.bilibili.com
   - DOMAIN-SUFFIX,api.dbokutv.com
@@ -68,7 +67,6 @@ payload:
   - DOMAIN-SUFFIX,api.rmedphk.com
   - DOMAIN-SUFFIX,api.sorani.cc
   - DOMAIN-SUFFIX,api.tmdb.org
-  - DOMAIN-SUFFIX,api.umygrx3.com
   - DOMAIN-SUFFIX,api.vuecloudrb.com
   - DOMAIN-SUFFIX,api.w32z7vtd.com
   - DOMAIN-SUFFIX,api.wjbwapi.cc
@@ -92,7 +90,6 @@ payload:
   - DOMAIN-SUFFIX,audio.bookan.com.cn
   - DOMAIN-SUFFIX,b23.tv
   - DOMAIN-SUFFIX,b59.p2vbviehb.cc
-  - DOMAIN-SUFFIX,badly.okttbipbu.cc
   - DOMAIN-SUFFIX,baidu.img.007manhua.com
   - DOMAIN-SUFFIX,baidu.jxbaodian.com
   - DOMAIN-SUFFIX,baobab.kaiyanapp.com
@@ -395,7 +392,6 @@ payload:
   - DOMAIN-SUFFIX,pic.cdn.drama.9ddm.com
   - DOMAIN-SUFFIX,pic.gyezbp.cn
   - DOMAIN-SUFFIX,pic.imgdb.cn
-  - DOMAIN-SUFFIX,pic.lzzypic.com
   - DOMAIN-SUFFIX,pic.rmb.bdstatic.com
   - DOMAIN-SUFFIX,pic.ry-pic.com
   - DOMAIN-SUFFIX,pic.youkupic.com
@@ -585,6 +581,7 @@ payload:
   - DOMAIN-SUFFIX,www.dsd900.com
   - DOMAIN-SUFFIX,www.dsd900.lol
   - DOMAIN-SUFFIX,www.dyg123.net
+  - DOMAIN-SUFFIX,www.eporner.com
   - DOMAIN-SUFFIX,www.free4kporn.com
   - DOMAIN-SUFFIX,www.fullhd.to
   - DOMAIN-SUFFIX,www.guangyapan.com
