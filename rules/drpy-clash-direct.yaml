@@ -1,6 +1,6 @@
 # drpy-node DIRECT (Clash/ClashMeta rule-provider)
-# Updated: 2026-12-03 04:08:10
-# Counts: DIRECT=670
+# Updated: 2026-12-04 04:08:40
+# Counts: DIRECT=671
 
 payload:
   - DOMAIN-SUFFIX,0img.hitv.com
@@ -25,6 +25,7 @@ payload:
   - DOMAIN-SUFFIX,4kzn.cc
   - DOMAIN-SUFFIX,525071.com
   - DOMAIN-SUFFIX,52soutong.com
+  - DOMAIN-SUFFIX,56vgj.tkxohouk.cc
   - DOMAIN-SUFFIX,5sing.kugou.com
   - DOMAIN-SUFFIX,618013.xyz
   - DOMAIN-SUFFIX,618608.xyz
@@ -45,18 +46,19 @@ payload:
   - DOMAIN-SUFFIX,ali2.a.kwimgs.com
   - DOMAIN-SUFFIX,alone.cmxzettb.com
   - DOMAIN-SUFFIX,alone.eeqvkpoh.cc
+  - DOMAIN-SUFFIX,alter.tkxohouk.cc
   - DOMAIN-SUFFIX,api-bc.wtzw.com
   - DOMAIN-SUFFIX,api-gw.wtzw.com
   - DOMAIN-SUFFIX,api-h5.uvod.tv
   - DOMAIN-SUFFIX,api-ks.wtzw.com
   - DOMAIN-SUFFIX,api-read.qmplaylet.com
   - DOMAIN-SUFFIX,api-store.qmplaylet.com
+  - DOMAIN-SUFFIX,api.6a7nnf7.com
   - DOMAIN-SUFFIX,api.asmrpleasure.com
   - DOMAIN-SUFFIX,api.bilibili.com
   - DOMAIN-SUFFIX,api.dbokutv.com
   - DOMAIN-SUFFIX,api.drama.9ddm.com
   - DOMAIN-SUFFIX,api.feijipan.com
-  - DOMAIN-SUFFIX,api.hiapp.icu
   - DOMAIN-SUFFIX,api.huangju.net
   - DOMAIN-SUFFIX,api.internal.temp-mail.io
   - DOMAIN-SUFFIX,api.ipajx0.cc
@@ -67,7 +69,7 @@ payload:
   - DOMAIN-SUFFIX,api.rmedphk.com
   - DOMAIN-SUFFIX,api.sorani.cc
   - DOMAIN-SUFFIX,api.tmdb.org
-  - DOMAIN-SUFFIX,api.vuecloudrb.com
+  - DOMAIN-SUFFIX,api.umygrx3.com
   - DOMAIN-SUFFIX,api.w32z7vtd.com
   - DOMAIN-SUFFIX,api.wjbwapi.cc
   - DOMAIN-SUFFIX,api.yujn.cn
@@ -86,6 +88,7 @@ payload:
   - DOMAIN-SUFFIX,asdqzz.lkkwip.cn
   - DOMAIN-SUFFIX,asmrpleasure.com
   - DOMAIN-SUFFIX,assign.p2vbviehb.cc
+  - DOMAIN-SUFFIX,assure.tkxohouk.cc
   - DOMAIN-SUFFIX,attack.bjidvlyog.com
   - DOMAIN-SUFFIX,audio.bookan.com.cn
   - DOMAIN-SUFFIX,b23.tv
@@ -100,6 +103,7 @@ payload:
   - DOMAIN-SUFFIX,bkimg.cdn.bcebos.com
   - DOMAIN-SUFFIX,blog.csdn.net
   - DOMAIN-SUFFIX,board.p2vbviehb.cc
+  - DOMAIN-SUFFIX,broken.tkxohouk.cc
   - DOMAIN-SUFFIX,bts-image.xyzcdn.net
   - DOMAIN-SUFFIX,bunny-wp-pullzone-evkkaifpq7.b-cdn.net
   - DOMAIN-SUFFIX,bunny-wp-pullzone-vmsonbke3o.b-cdn.net
@@ -558,7 +562,6 @@ payload:
   - DOMAIN-SUFFIX,wsdvs.com
   - DOMAIN-SUFFIX,wsingbssdl.kugou.com
   - DOMAIN-SUFFIX,wsrv.nl
-  - DOMAIN-SUFFIX,wuabeza.gyqspl.cn
   - DOMAIN-SUFFIX,ww.aituitu.com
   - DOMAIN-SUFFIX,www.22a5.com
   - DOMAIN-SUFFIX,www.4kvm.net
@@ -581,7 +584,6 @@ payload:
   - DOMAIN-SUFFIX,www.dsd900.com
   - DOMAIN-SUFFIX,www.dsd900.lol
   - DOMAIN-SUFFIX,www.dyg123.net
-  - DOMAIN-SUFFIX,www.eporner.com
   - DOMAIN-SUFFIX,www.free4kporn.com
   - DOMAIN-SUFFIX,www.fullhd.to
   - DOMAIN-SUFFIX,www.guangyapan.com
@@ -650,7 +652,6 @@ payload:
   - DOMAIN-SUFFIX,xmhk.7wzx9.com
   - DOMAIN-SUFFIX,xmu.ezgdtehh.com
   - DOMAIN-SUFFIX,xmu.gpcqqmsof.cc
-  - DOMAIN-SUFFIX,xqjzvcvt.top
   - DOMAIN-SUFFIX,xrpm.eu.cc
   - DOMAIN-SUFFIX,xsayang.fun
   - DOMAIN-SUFFIX,xtoey0-1751-ppp.oss-accelerate.aliyuncs.com
