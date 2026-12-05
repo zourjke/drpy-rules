@@ -1,6 +1,6 @@
 # drpy-node DIRECT (Clash/ClashMeta rule-provider)
-# Updated: 2026-12-05 04:08:32
-# Counts: DIRECT=669
+# Updated: 2026-12-06 04:08:29
+# Counts: DIRECT=672
 
 payload:
   - DOMAIN-SUFFIX,0img.hitv.com
@@ -44,6 +44,7 @@ payload:
   - DOMAIN-SUFFIX,ali-img.kaiyanapp.com
   - DOMAIN-SUFFIX,ali2.a.kwimgs.com
   - DOMAIN-SUFFIX,alone.cmxzettb.com
+  - DOMAIN-SUFFIX,alone.eeqvkpoh.cc
   - DOMAIN-SUFFIX,alter.tkxohouk.cc
   - DOMAIN-SUFFIX,api-bc.wtzw.com
   - DOMAIN-SUFFIX,api-gw.wtzw.com
@@ -73,6 +74,7 @@ payload:
   - DOMAIN-SUFFIX,api.yujn.cn
   - DOMAIN-SUFFIX,api3-normal-sinfonlinea.fqnovel.com
   - DOMAIN-SUFFIX,api5-hl.qishui.com
+  - DOMAIN-SUFFIX,api5-normal-lq.fqnovel.com
   - DOMAIN-SUFFIX,api5-normal-sinfonlinea.fqnovel.com
   - DOMAIN-SUFFIX,api5-normal-sinfonlineb.fqnovel.com
   - DOMAIN-SUFFIX,apidd.spthgb.com
@@ -90,7 +92,6 @@ payload:
   - DOMAIN-SUFFIX,attack.bjidvlyog.com
   - DOMAIN-SUFFIX,audio.bookan.com.cn
   - DOMAIN-SUFFIX,b23.tv
-  - DOMAIN-SUFFIX,b59.p2vbviehb.cc
   - DOMAIN-SUFFIX,badly.okttbipbu.cc
   - DOMAIN-SUFFIX,baidu.img.007manhua.com
   - DOMAIN-SUFFIX,baidu.jxbaodian.com
@@ -190,6 +191,7 @@ payload:
   - DOMAIN-SUFFIX,gimg0.baidu.com
   - DOMAIN-SUFFIX,gitee.com
   - DOMAIN-SUFFIX,github.com
+  - DOMAIN-SUFFIX,h5.xxoo168.org
   - DOMAIN-SUFFIX,h5.xxoox96.org
   - DOMAIN-SUFFIX,hd.kuktxu.com
   - DOMAIN-SUFFIX,hhmage.com
@@ -434,6 +436,7 @@ payload:
   - DOMAIN-SUFFIX,qw.oolrvd.cn
   - DOMAIN-SUFFIX,r0hiexcmqu1o.cc
   - DOMAIN-SUFFIX,r2.xchina.download
+  - DOMAIN-SUFFIX,reading.snssdk.com
   - DOMAIN-SUFFIX,res1.ubestkid.com
   - DOMAIN-SUFFIX,resource-cdn.tuxiaobei.com
   - DOMAIN-SUFFIX,resvd.ubestkid.com
