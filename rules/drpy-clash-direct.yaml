@@ -1,6 +1,6 @@
 # drpy-node DIRECT (Clash/ClashMeta rule-provider)
-# Updated: 2026-12-06 04:08:29
-# Counts: DIRECT=672
+# Updated: 2026-12-07 04:09:49
+# Counts: DIRECT=666
 
 payload:
   - DOMAIN-SUFFIX,0img.hitv.com
@@ -24,6 +24,7 @@ payload:
   - DOMAIN-SUFFIX,4img.mgtv.com
   - DOMAIN-SUFFIX,4kzn.cc
   - DOMAIN-SUFFIX,525071.com
+  - DOMAIN-SUFFIX,52soutong.com
   - DOMAIN-SUFFIX,56vgj.tkxohouk.cc
   - DOMAIN-SUFFIX,5sing.kugou.com
   - DOMAIN-SUFFIX,618013.xyz
@@ -33,8 +34,6 @@ payload:
   - DOMAIN-SUFFIX,881wiketzwekhela.zztcaigou.com
   - DOMAIN-SUFFIX,911tanhua.com
   - DOMAIN-SUFFIX,911tanhua.net
-  - DOMAIN-SUFFIX,a.xjjkdfw4.sbs
-  - DOMAIN-SUFFIX,ab.xjjkdfw4.sbs
   - DOMAIN-SUFFIX,acs.youku.com
   - DOMAIN-SUFFIX,adult-tv-channels.com
   - DOMAIN-SUFFIX,agency.bjidvlyog.com
@@ -52,7 +51,6 @@ payload:
   - DOMAIN-SUFFIX,api-ks.wtzw.com
   - DOMAIN-SUFFIX,api-read.qmplaylet.com
   - DOMAIN-SUFFIX,api-store.qmplaylet.com
-  - DOMAIN-SUFFIX,api.6a7nnf7.com
   - DOMAIN-SUFFIX,api.asmrpleasure.com
   - DOMAIN-SUFFIX,api.bilibili.com
   - DOMAIN-SUFFIX,api.dbokutv.com
@@ -92,13 +90,13 @@ payload:
   - DOMAIN-SUFFIX,attack.bjidvlyog.com
   - DOMAIN-SUFFIX,audio.bookan.com.cn
   - DOMAIN-SUFFIX,b23.tv
+  - DOMAIN-SUFFIX,b59.p2vbviehb.cc
   - DOMAIN-SUFFIX,badly.okttbipbu.cc
   - DOMAIN-SUFFIX,baidu.img.007manhua.com
   - DOMAIN-SUFFIX,baidu.jxbaodian.com
   - DOMAIN-SUFFIX,baobab.kaiyanapp.com
   - DOMAIN-SUFFIX,bfeng10.com
   - DOMAIN-SUFFIX,bfikuncdn.com
-  - DOMAIN-SUFFIX,bh5873.top
   - DOMAIN-SUFFIX,bizcommon.alicdn.com
   - DOMAIN-SUFFIX,bkimg.cdn.bcebos.com
   - DOMAIN-SUFFIX,blog.csdn.net
@@ -168,7 +166,6 @@ payload:
   - DOMAIN-SUFFIX,ec-sccd-cu-01-02.bilivideo.com
   - DOMAIN-SUFFIX,edge-hls.doppiocdn.com
   - DOMAIN-SUFFIX,edge-hls.doppiocdn.net
-  - DOMAIN-SUFFIX,edge-hls.growcdnssedge.com
   - DOMAIN-SUFFIX,edge-hls.sacfedge.com
   - DOMAIN-SUFFIX,edge8-lax.live.mmcdn.com
   - DOMAIN-SUFFIX,edge9-lax.live.mmcdn.com
@@ -332,7 +329,6 @@ payload:
   - DOMAIN-SUFFIX,ma0m1ss3a5chap.621g3uxa.com
   - DOMAIN-SUFFIX,mcspapp.5g.wasu.tv
   - DOMAIN-SUFFIX,mcsppic.5g.wasu.tv
-  - DOMAIN-SUFFIX,media-hls.growcdnssedge.com
   - DOMAIN-SUFFIX,media-hls.sacfedge.com
   - DOMAIN-SUFFIX,meirentu.club
   - DOMAIN-SUFFIX,meizi5.com
@@ -626,7 +622,6 @@ payload:
   - DOMAIN-SUFFIX,www.wasu.cn
   - DOMAIN-SUFFIX,www.wogg.net
   - DOMAIN-SUFFIX,www.xb6v.com
-  - DOMAIN-SUFFIX,www.xjjkdfw4.sbs
   - DOMAIN-SUFFIX,www.xn--wcv59z.com
   - DOMAIN-SUFFIX,www.xnhrsb.com
   - DOMAIN-SUFFIX,www.yeguodj.com
@@ -647,7 +642,6 @@ payload:
   - DOMAIN-SUFFIX,xcrejtnwehla.korey0sh1.com
   - DOMAIN-SUFFIX,xifan-api-cn.youlishipin.com
   - DOMAIN-SUFFIX,xifan.heytapimage.com
-  - DOMAIN-SUFFIX,xjjkdfw4.sbs
   - DOMAIN-SUFFIX,xl.xltupian.com
   - DOMAIN-SUFFIX,xmhk.7wzx9.com
   - DOMAIN-SUFFIX,xmu.ezgdtehh.com
