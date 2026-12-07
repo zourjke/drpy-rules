@@ -1,6 +1,6 @@
 # drpy-node DIRECT (Clash/ClashMeta rule-provider)
-# Updated: 2026-12-07 04:09:49
-# Counts: DIRECT=666
+# Updated: 2026-12-08 04:08:29
+# Counts: DIRECT=675
 
 payload:
   - DOMAIN-SUFFIX,0img.hitv.com
@@ -32,8 +32,11 @@ payload:
   - DOMAIN-SUFFIX,71us.tov7yi5pxg.cc
   - DOMAIN-SUFFIX,7iwopvf.fz4qivnf.work
   - DOMAIN-SUFFIX,881wiketzwekhela.zztcaigou.com
+  - DOMAIN-SUFFIX,8u3m21v0.nspdh.com
   - DOMAIN-SUFFIX,911tanhua.com
   - DOMAIN-SUFFIX,911tanhua.net
+  - DOMAIN-SUFFIX,a.xjjkdfw4.sbs
+  - DOMAIN-SUFFIX,ab.xjjkdfw4.sbs
   - DOMAIN-SUFFIX,acs.youku.com
   - DOMAIN-SUFFIX,adult-tv-channels.com
   - DOMAIN-SUFFIX,agency.bjidvlyog.com
@@ -51,6 +54,7 @@ payload:
   - DOMAIN-SUFFIX,api-ks.wtzw.com
   - DOMAIN-SUFFIX,api-read.qmplaylet.com
   - DOMAIN-SUFFIX,api-store.qmplaylet.com
+  - DOMAIN-SUFFIX,api.6a7nnf7.com
   - DOMAIN-SUFFIX,api.asmrpleasure.com
   - DOMAIN-SUFFIX,api.bilibili.com
   - DOMAIN-SUFFIX,api.dbokutv.com
@@ -166,6 +170,7 @@ payload:
   - DOMAIN-SUFFIX,ec-sccd-cu-01-02.bilivideo.com
   - DOMAIN-SUFFIX,edge-hls.doppiocdn.com
   - DOMAIN-SUFFIX,edge-hls.doppiocdn.net
+  - DOMAIN-SUFFIX,edge-hls.growcdnssedge.com
   - DOMAIN-SUFFIX,edge-hls.sacfedge.com
   - DOMAIN-SUFFIX,edge8-lax.live.mmcdn.com
   - DOMAIN-SUFFIX,edge9-lax.live.mmcdn.com
@@ -187,9 +192,7 @@ payload:
   - DOMAIN-SUFFIX,ghproxy.net
   - DOMAIN-SUFFIX,gimg0.baidu.com
   - DOMAIN-SUFFIX,gitee.com
-  - DOMAIN-SUFFIX,github.com
   - DOMAIN-SUFFIX,h5.xxoo168.org
-  - DOMAIN-SUFFIX,h5.xxoox96.org
   - DOMAIN-SUFFIX,hd.kuktxu.com
   - DOMAIN-SUFFIX,hhmage.com
   - DOMAIN-SUFFIX,hit.bnmdquasi.cc
@@ -329,6 +332,7 @@ payload:
   - DOMAIN-SUFFIX,ma0m1ss3a5chap.621g3uxa.com
   - DOMAIN-SUFFIX,mcspapp.5g.wasu.tv
   - DOMAIN-SUFFIX,mcsppic.5g.wasu.tv
+  - DOMAIN-SUFFIX,media-hls.growcdnssedge.com
   - DOMAIN-SUFFIX,media-hls.sacfedge.com
   - DOMAIN-SUFFIX,meirentu.club
   - DOMAIN-SUFFIX,meizi5.com
@@ -367,6 +371,7 @@ payload:
   - DOMAIN-SUFFIX,p3-novel-sign.byteimg.com
   - DOMAIN-SUFFIX,p3-novel.byteimg.com
   - DOMAIN-SUFFIX,p3-reading-sign.fqnovelpic.com
+  - DOMAIN-SUFFIX,p3.2hcs0.com
   - DOMAIN-SUFFIX,p3.img.cctvpic.com
   - DOMAIN-SUFFIX,p3.qhimg.com
   - DOMAIN-SUFFIX,p4.img.cctvpic.com
@@ -374,6 +379,8 @@ payload:
   - DOMAIN-SUFFIX,p5.img.cctvpic.com
   - DOMAIN-SUFFIX,p6-novel.byteimg.com
   - DOMAIN-SUFFIX,p6.qhimg.com
+  - DOMAIN-SUFFIX,p7.2hcs0.com
+  - DOMAIN-SUFFIX,p7.qikairui.com
   - DOMAIN-SUFFIX,p8.qhimg.com
   - DOMAIN-SUFFIX,p9-novel-sign.byteimg.com
   - DOMAIN-SUFFIX,p9-reading-sign.fqnovelpic.com
@@ -622,6 +629,7 @@ payload:
   - DOMAIN-SUFFIX,www.wasu.cn
   - DOMAIN-SUFFIX,www.wogg.net
   - DOMAIN-SUFFIX,www.xb6v.com
+  - DOMAIN-SUFFIX,www.xjjkdfw4.sbs
   - DOMAIN-SUFFIX,www.xn--wcv59z.com
   - DOMAIN-SUFFIX,www.xnhrsb.com
   - DOMAIN-SUFFIX,www.yeguodj.com
@@ -642,6 +650,7 @@ payload:
   - DOMAIN-SUFFIX,xcrejtnwehla.korey0sh1.com
   - DOMAIN-SUFFIX,xifan-api-cn.youlishipin.com
   - DOMAIN-SUFFIX,xifan.heytapimage.com
+  - DOMAIN-SUFFIX,xjjkdfw4.sbs
   - DOMAIN-SUFFIX,xl.xltupian.com
   - DOMAIN-SUFFIX,xmhk.7wzx9.com
   - DOMAIN-SUFFIX,xmu.ezgdtehh.com
