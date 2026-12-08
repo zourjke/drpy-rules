@@ -1,45 +1,11 @@
 # drpy-node 源站分流规则 (QuantumultX)
-# 更新时间: 2026-12-08 04:08:29
-# 统计: DIRECT=675, PROXY=37
+# 更新时间: 2026-12-09 04:09:07
+# 统计: DIRECT=672, PROXY=3
 
 # 需要代理的域名
-HOST-SUFFIX,4hu.tv,PROXY
-HOST-SUFFIX,51cg1.com,PROXY
-HOST-SUFFIX,8se.me,PROXY
-HOST-SUFFIX,91shenshi.com,PROXY
-HOST-SUFFIX,api1.cszmys.com,PROXY
-HOST-SUFFIX,bh5873.top,PROXY
-HOST-SUFFIX,gapi0320.3njzmrx1.com,PROXY
-HOST-SUFFIX,h5.rykamuzw.ink,PROXY
-HOST-SUFFIX,h5.xxoox96.org,PROXY
-HOST-SUFFIX,hsck123.com,PROXY
-HOST-SUFFIX,hsex.icu,PROXY
-HOST-SUFFIX,huangguoai.ai,PROXY
-HOST-SUFFIX,huanyu-proxy.daoyufan.workers.dev,PROXY
-HOST-SUFFIX,imgpublic.ycomesc.live,PROXY
-HOST-SUFFIX,iqqab.com,PROXY
-HOST-SUFFIX,iqqtv.net,PROXY
-HOST-SUFFIX,javdb.com,PROXY
-HOST-SUFFIX,jsonbfq1.cszmys.com,PROXY
-HOST-SUFFIX,missav.ai,PROXY
-HOST-SUFFIX,penthousegold.com,PROXY
-HOST-SUFFIX,personalmv.com,PROXY
-HOST-SUFFIX,t.061899.xyz,PROXY
-HOST-SUFFIX,videos1.cszmys.com,PROXY
-HOST-SUFFIX,vpnpick.com,PROXY
-HOST-SUFFIX,whos.tv,PROXY
-HOST-SUFFIX,www.4kvm.org,PROXY
-HOST-SUFFIX,www.bttwo.net,PROXY
-HOST-SUFFIX,www.dsd.com.se,PROXY
-HOST-SUFFIX,www.dycg66.com,PROXY
-HOST-SUFFIX,www.haijiao.com,PROXY
-HOST-SUFFIX,www.ho5ho.com,PROXY
-HOST-SUFFIX,www.ibbs.pro,PROXY
-HOST-SUFFIX,www.libvio.com,PROXY
-HOST-SUFFIX,www.tube8.com,PROXY
-HOST-SUFFIX,www.uaa.com,PROXY
-HOST-SUFFIX,www.xsnvshen.com,PROXY
-HOST-SUFFIX,z9f8y.com,PROXY
+HOST-SUFFIX,api.ok.ru,PROXY
+HOST-SUFFIX,cloudflare-dns.com,PROXY
+HOST-SUFFIX,www.4kcz.com,PROXY
 
 # 手工补充
 IP-CIDR,58.99.33.0/24,PROXY
@@ -65,7 +31,6 @@ HOST-SUFFIX,3vimg.hitv.com,DIRECT
 HOST-SUFFIX,4img.hitv.com,DIRECT
 HOST-SUFFIX,4img.mgtv.com,DIRECT
 HOST-SUFFIX,4kzn.cc,DIRECT
-HOST-SUFFIX,525071.com,DIRECT
 HOST-SUFFIX,52soutong.com,DIRECT
 HOST-SUFFIX,56vgj.tkxohouk.cc,DIRECT
 HOST-SUFFIX,5sing.kugou.com,DIRECT
@@ -75,6 +40,7 @@ HOST-SUFFIX,71us.tov7yi5pxg.cc,DIRECT
 HOST-SUFFIX,7iwopvf.fz4qivnf.work,DIRECT
 HOST-SUFFIX,881wiketzwekhela.zztcaigou.com,DIRECT
 HOST-SUFFIX,8u3m21v0.nspdh.com,DIRECT
+HOST-SUFFIX,8u3m21v0a.nspdh.com,DIRECT
 HOST-SUFFIX,911tanhua.com,DIRECT
 HOST-SUFFIX,911tanhua.net,DIRECT
 HOST-SUFFIX,a.xjjkdfw4.sbs,DIRECT
@@ -96,7 +62,6 @@ HOST-SUFFIX,api-h5.uvod.tv,DIRECT
 HOST-SUFFIX,api-ks.wtzw.com,DIRECT
 HOST-SUFFIX,api-read.qmplaylet.com,DIRECT
 HOST-SUFFIX,api-store.qmplaylet.com,DIRECT
-HOST-SUFFIX,api.6a7nnf7.com,DIRECT
 HOST-SUFFIX,api.asmrpleasure.com,DIRECT
 HOST-SUFFIX,api.bilibili.com,DIRECT
 HOST-SUFFIX,api.dbokutv.com,DIRECT
@@ -109,11 +74,8 @@ HOST-SUFFIX,api.live.bilibili.com,DIRECT
 HOST-SUFFIX,api.mail.tm,DIRECT
 HOST-SUFFIX,api.march24168.online,DIRECT
 HOST-SUFFIX,api.nn.ci,DIRECT
-HOST-SUFFIX,api.rmedphk.com,DIRECT
 HOST-SUFFIX,api.sorani.cc,DIRECT
 HOST-SUFFIX,api.tmdb.org,DIRECT
-HOST-SUFFIX,api.umygrx3.com,DIRECT
-HOST-SUFFIX,api.w32z7vtd.com,DIRECT
 HOST-SUFFIX,api.wjbwapi.cc,DIRECT
 HOST-SUFFIX,api.yujn.cn,DIRECT
 HOST-SUFFIX,api3-normal-sinfonlinea.fqnovel.com,DIRECT
@@ -198,7 +160,6 @@ HOST-SUFFIX,dcjrsb.com,DIRECT
 HOST-SUFFIX,dd-static.jd.com,DIRECT
 HOST-SUFFIX,delivery.douyinpaly.com,DIRECT
 HOST-SUFFIX,desirewf.cc,DIRECT
-HOST-SUFFIX,dhysy9alxu0gy.cloudfront.net,DIRECT
 HOST-SUFFIX,dj.youlishipin.com,DIRECT
 HOST-SUFFIX,djadeljtela.mtkeji66.com,DIRECT
 HOST-SUFFIX,dns.alidns.com,DIRECT
@@ -234,7 +195,9 @@ HOST-SUFFIX,gh-proxy.org,DIRECT
 HOST-SUFFIX,ghproxy.net,DIRECT
 HOST-SUFFIX,gimg0.baidu.com,DIRECT
 HOST-SUFFIX,gitee.com,DIRECT
+HOST-SUFFIX,github.com,DIRECT
 HOST-SUFFIX,h5.xxoo168.org,DIRECT
+HOST-SUFFIX,h5.xxoox96.org,DIRECT
 HOST-SUFFIX,hd.kuktxu.com,DIRECT
 HOST-SUFFIX,hhmage.com,DIRECT
 HOST-SUFFIX,hit.bnmdquasi.cc,DIRECT
@@ -629,6 +592,7 @@ HOST-SUFFIX,www.douyu.com,DIRECT
 HOST-SUFFIX,www.dsd900.com,DIRECT
 HOST-SUFFIX,www.dsd900.lol,DIRECT
 HOST-SUFFIX,www.dyg123.net,DIRECT
+HOST-SUFFIX,www.eporner.com,DIRECT
 HOST-SUFFIX,www.free4kporn.com,DIRECT
 HOST-SUFFIX,www.fullhd.to,DIRECT
 HOST-SUFFIX,www.guangyapan.com,DIRECT
@@ -698,7 +662,6 @@ HOST-SUFFIX,xmhk.7wzx9.com,DIRECT
 HOST-SUFFIX,xmu.ezgdtehh.com,DIRECT
 HOST-SUFFIX,xmu.gpcqqmsof.cc,DIRECT
 HOST-SUFFIX,xqjzvcvt.top,DIRECT
-HOST-SUFFIX,xrpm.eu.cc,DIRECT
 HOST-SUFFIX,xsayang.fun,DIRECT
 HOST-SUFFIX,xtoey0-1751-ppp.oss-accelerate.aliyuncs.com,DIRECT
 HOST-SUFFIX,xwang06.com,DIRECT
