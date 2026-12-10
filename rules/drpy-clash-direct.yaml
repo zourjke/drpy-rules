@@ -1,6 +1,6 @@
 # drpy-node DIRECT (Clash/ClashMeta rule-provider)
-# Updated: 2026-12-10 04:09:06
-# Counts: DIRECT=671
+# Updated: 2026-12-11 04:09:07
+# Counts: DIRECT=674
 
 payload:
   - DOMAIN-SUFFIX,0img.hitv.com
@@ -52,6 +52,9 @@ payload:
   - DOMAIN-SUFFIX,api-gw.wtzw.com
   - DOMAIN-SUFFIX,api-h5.uvod.tv
   - DOMAIN-SUFFIX,api-ks.wtzw.com
+  - DOMAIN-SUFFIX,api-read.qmplaylet.com
+  - DOMAIN-SUFFIX,api-store.qmplaylet.com
+  - DOMAIN-SUFFIX,api.6a7nnf7.com
   - DOMAIN-SUFFIX,api.asmrpleasure.com
   - DOMAIN-SUFFIX,api.bilibili.com
   - DOMAIN-SUFFIX,api.dbokutv.com
@@ -92,7 +95,6 @@ payload:
   - DOMAIN-SUFFIX,audio.bookan.com.cn
   - DOMAIN-SUFFIX,b23.tv
   - DOMAIN-SUFFIX,b59.p2vbviehb.cc
-  - DOMAIN-SUFFIX,badly.okttbipbu.cc
   - DOMAIN-SUFFIX,baidu.img.007manhua.com
   - DOMAIN-SUFFIX,baidu.jxbaodian.com
   - DOMAIN-SUFFIX,baobab.kaiyanapp.com
@@ -189,6 +191,7 @@ payload:
   - DOMAIN-SUFFIX,gimg0.baidu.com
   - DOMAIN-SUFFIX,gitee.com
   - DOMAIN-SUFFIX,github.com
+  - DOMAIN-SUFFIX,h5.xxoo168.org
   - DOMAIN-SUFFIX,h5.xxoox96.org
   - DOMAIN-SUFFIX,hd.kuktxu.com
   - DOMAIN-SUFFIX,hhmage.com
@@ -202,9 +205,9 @@ payload:
   - DOMAIN-SUFFIX,hongniuzyimage.com
   - DOMAIN-SUFFIX,hot-box-gen.mushroomtrack.com
   - DOMAIN-SUFFIX,hs-live-cover.msstatic.com
-  - DOMAIN-SUFFIX,hsck.tv
   - DOMAIN-SUFFIX,huakui.com
   - DOMAIN-SUFFIX,huangguoai.ai
+  - DOMAIN-SUFFIX,huangguoai.com
   - DOMAIN-SUFFIX,huangguoai.me
   - DOMAIN-SUFFIX,huawei-baidu-alibaba.henxihuan-ma.top
   - DOMAIN-SUFFIX,huyaimg.msstatic.com
@@ -489,7 +492,6 @@ payload:
   - DOMAIN-SUFFIX,t27.cdn2020.com
   - DOMAIN-SUFFIX,t4.wnimg2.cfd
   - DOMAIN-SUFFIX,t8.baidu.com
-  - DOMAIN-SUFFIX,taoo.xyz
   - DOMAIN-SUFFIX,thborsejnetsa002la.zztcaigou.com
   - DOMAIN-SUFFIX,thu.bnmdquasi.cc
   - DOMAIN-SUFFIX,thu.gpcqqmsof.cc
@@ -653,6 +655,7 @@ payload:
   - DOMAIN-SUFFIX,xmhk.7wzx9.com
   - DOMAIN-SUFFIX,xmu.ezgdtehh.com
   - DOMAIN-SUFFIX,xmu.gpcqqmsof.cc
+  - DOMAIN-SUFFIX,xrpm.eu.cc
   - DOMAIN-SUFFIX,xsayang.fun
   - DOMAIN-SUFFIX,xtoey0-1751-ppp.oss-accelerate.aliyuncs.com
   - DOMAIN-SUFFIX,xwang06.com
