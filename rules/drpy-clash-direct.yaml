@@ -1,5 +1,5 @@
 # drpy-node DIRECT (Clash/ClashMeta rule-provider)
-# Updated: 2026-12-11 04:09:07
+# Updated: 2026-12-12 04:09:00
 # Counts: DIRECT=674
 
 payload:
@@ -34,7 +34,6 @@ payload:
   - DOMAIN-SUFFIX,881wiketzwekhela.zztcaigou.com
   - DOMAIN-SUFFIX,8u3m21v0.nspdh.com
   - DOMAIN-SUFFIX,8u3m21v0a.nspdh.com
-  - DOMAIN-SUFFIX,911tanhua.com
   - DOMAIN-SUFFIX,911tanhua.net
   - DOMAIN-SUFFIX,a.xjjkdfw4.sbs
   - DOMAIN-SUFFIX,ab.xjjkdfw4.sbs
@@ -47,6 +46,7 @@ payload:
   - DOMAIN-SUFFIX,ali-img.kaiyanapp.com
   - DOMAIN-SUFFIX,ali2.a.kwimgs.com
   - DOMAIN-SUFFIX,alone.cmxzettb.com
+  - DOMAIN-SUFFIX,alone.eeqvkpoh.cc
   - DOMAIN-SUFFIX,alter.tkxohouk.cc
   - DOMAIN-SUFFIX,api-bc.wtzw.com
   - DOMAIN-SUFFIX,api-gw.wtzw.com
@@ -89,12 +89,12 @@ payload:
   - DOMAIN-SUFFIX,aqsmimg4711.sbs
   - DOMAIN-SUFFIX,asdqzz.lkkwip.cn
   - DOMAIN-SUFFIX,asmrpleasure.com
-  - DOMAIN-SUFFIX,assign.p2vbviehb.cc
   - DOMAIN-SUFFIX,assure.tkxohouk.cc
   - DOMAIN-SUFFIX,attack.bjidvlyog.com
   - DOMAIN-SUFFIX,audio.bookan.com.cn
   - DOMAIN-SUFFIX,b23.tv
   - DOMAIN-SUFFIX,b59.p2vbviehb.cc
+  - DOMAIN-SUFFIX,badly.okttbipbu.cc
   - DOMAIN-SUFFIX,baidu.img.007manhua.com
   - DOMAIN-SUFFIX,baidu.jxbaodian.com
   - DOMAIN-SUFFIX,baobab.kaiyanapp.com
@@ -203,10 +203,10 @@ payload:
   - DOMAIN-SUFFIX,ho5hocdn1.b-cdn.net
   - DOMAIN-SUFFIX,hongguoduanju.com
   - DOMAIN-SUFFIX,hongniuzyimage.com
+  - DOMAIN-SUFFIX,honi-moly-yami.mushroomtrack.com
   - DOMAIN-SUFFIX,hot-box-gen.mushroomtrack.com
   - DOMAIN-SUFFIX,hs-live-cover.msstatic.com
   - DOMAIN-SUFFIX,huakui.com
-  - DOMAIN-SUFFIX,huangguoai.ai
   - DOMAIN-SUFFIX,huangguoai.com
   - DOMAIN-SUFFIX,huangguoai.me
   - DOMAIN-SUFFIX,huawei-baidu-alibaba.henxihuan-ma.top
@@ -272,7 +272,6 @@ payload:
   - DOMAIN-SUFFIX,imgs.xiurenys.com
   - DOMAIN-SUFFIX,inews.gtimg.com
   - DOMAIN-SUFFIX,ipajx0.cc
-  - DOMAIN-SUFFIX,iqqab.com
   - DOMAIN-SUFFIX,iqqah.com
   - DOMAIN-SUFFIX,is1-ssl.mzstatic.com
   - DOMAIN-SUFFIX,j741f6c110b3cf.xyz
@@ -352,6 +351,7 @@ payload:
   - DOMAIN-SUFFIX,nnyy.la
   - DOMAIN-SUFFIX,novel.snssdk.com
   - DOMAIN-SUFFIX,obs.3688baihuo.com
+  - DOMAIN-SUFFIX,okporntv.com
   - DOMAIN-SUFFIX,okteve.com
   - DOMAIN-SUFFIX,ottphoto.daoran.tv
   - DOMAIN-SUFFIX,oxax.tv
@@ -588,6 +588,7 @@ payload:
   - DOMAIN-SUFFIX,www.dsd900.com
   - DOMAIN-SUFFIX,www.dsd900.lol
   - DOMAIN-SUFFIX,www.dyg123.net
+  - DOMAIN-SUFFIX,www.eporner.com
   - DOMAIN-SUFFIX,www.free4kporn.com
   - DOMAIN-SUFFIX,www.fullhd.to
   - DOMAIN-SUFFIX,www.guangyapan.com
@@ -616,7 +617,6 @@ payload:
   - DOMAIN-SUFFIX,www.ntmsxy.com
   - DOMAIN-SUFFIX,www.qimao.com
   - DOMAIN-SUFFIX,www.qingting.fm
-  - DOMAIN-SUFFIX,www.qsxy.top
   - DOMAIN-SUFFIX,www.quduwx.net
   - DOMAIN-SUFFIX,www.sorani.net
   - DOMAIN-SUFFIX,www.sudugu.org
