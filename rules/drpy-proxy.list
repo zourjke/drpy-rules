@@ -1,6 +1,6 @@
 # drpy-node 源站分流规则 (QuantumultX)
-# 更新时间: 2026-12-12 04:09:00
-# 统计: DIRECT=674, PROXY=79
+# 更新时间: 2026-12-13 04:09:25
+# 统计: DIRECT=679, PROXY=82
 
 # 需要代理的域名
 HOST-SUFFIX,123av.com,PROXY
@@ -16,7 +16,6 @@ HOST-SUFFIX,api.ok.ru,PROXY
 HOST-SUFFIX,api.xinlangapi.com,PROXY
 HOST-SUFFIX,api1.cszmys.com,PROXY
 HOST-SUFFIX,assets-cdn.jable.tv,PROXY
-HOST-SUFFIX,assign.p2vbviehb.cc,PROXY
 HOST-SUFFIX,bad.news,PROXY
 HOST-SUFFIX,beeg.com,PROXY
 HOST-SUFFIX,bh5873.top,PROXY
@@ -25,17 +24,21 @@ HOST-SUFFIX,cloudflare-dns.com,PROXY
 HOST-SUFFIX,cn.xhamster.com,PROXY
 HOST-SUFFIX,encrypted-tbn0.gstatic.com,PROXY
 HOST-SUFFIX,gapi0320.3njzmrx1.com,PROXY
+HOST-SUFFIX,github.com,PROXY
 HOST-SUFFIX,h5.rykamuzw.ink,PROXY
 HOST-SUFFIX,hsck123.com,PROXY
 HOST-SUFFIX,hsex.icu,PROXY
 HOST-SUFFIX,hstream.moe,PROXY
+HOST-SUFFIX,huangguoai.ai,PROXY
 HOST-SUFFIX,huanyu-proxy.daoyufan.workers.dev,PROXY
 HOST-SUFFIX,i.pinimg.com,PROXY
 HOST-SUFFIX,img.lzzyimg.com,PROXY
 HOST-SUFFIX,imgpublic.ycomesc.live,PROXY
+HOST-SUFFIX,iqqab.com,PROXY
 HOST-SUFFIX,iqqtv.net,PROXY
 HOST-SUFFIX,jable.tv,PROXY
 HOST-SUFFIX,javdb.com,PROXY
+HOST-SUFFIX,javdb580.com,PROXY
 HOST-SUFFIX,jsonbfq1.cszmys.com,PROXY
 HOST-SUFFIX,kanliao7.net,PROXY
 HOST-SUFFIX,kanliao7.org,PROXY
@@ -118,6 +121,7 @@ HOST-SUFFIX,7iwopvf.fz4qivnf.work,DIRECT
 HOST-SUFFIX,881wiketzwekhela.zztcaigou.com,DIRECT
 HOST-SUFFIX,8u3m21v0.nspdh.com,DIRECT
 HOST-SUFFIX,8u3m21v0a.nspdh.com,DIRECT
+HOST-SUFFIX,911tanhua.com,DIRECT
 HOST-SUFFIX,911tanhua.net,DIRECT
 HOST-SUFFIX,a.xjjkdfw4.sbs,DIRECT
 HOST-SUFFIX,ab.xjjkdfw4.sbs,DIRECT
@@ -173,7 +177,9 @@ HOST-SUFFIX,aqsmimg4710.sbs,DIRECT
 HOST-SUFFIX,aqsmimg4711.sbs,DIRECT
 HOST-SUFFIX,asdqzz.lkkwip.cn,DIRECT
 HOST-SUFFIX,asmrpleasure.com,DIRECT
+HOST-SUFFIX,assign.p2vbviehb.cc,DIRECT
 HOST-SUFFIX,assure.tkxohouk.cc,DIRECT
+HOST-SUFFIX,astin-cowing.mushroomtrack.com,DIRECT
 HOST-SUFFIX,attack.bjidvlyog.com,DIRECT
 HOST-SUFFIX,audio.bookan.com.cn,DIRECT
 HOST-SUFFIX,b23.tv,DIRECT
@@ -194,6 +200,7 @@ HOST-SUFFIX,bunny-wp-pullzone-evkkaifpq7.b-cdn.net,DIRECT
 HOST-SUFFIX,bunny-wp-pullzone-vmsonbke3o.b-cdn.net,DIRECT
 HOST-SUFFIX,bus.p2vbviehb.cc,DIRECT
 HOST-SUFFIX,c.y.qq.com,DIRECT
+HOST-SUFFIX,c0.jdbstatic.com,DIRECT
 HOST-SUFFIX,cam4-hls.xcdnpro.com,DIRECT
 HOST-SUFFIX,catembylegacy.fastcdn.dpdns.org,DIRECT
 HOST-SUFFIX,cc.163.com,DIRECT
@@ -220,6 +227,7 @@ HOST-SUFFIX,cj.lianfaka.com,DIRECT
 HOST-SUFFIX,cjhecnimg.jiekrrj.cn,DIRECT
 HOST-SUFFIX,clasdddojigmdon.htadim.com,DIRECT
 HOST-SUFFIX,cllcfqlhyl.tpym263.cc,DIRECT
+HOST-SUFFIX,cmsyt.lyyytv.cn,DIRECT
 HOST-SUFFIX,cn.dzmanga.com,DIRECT
 HOST-SUFFIX,cors.eu.org,DIRECT
 HOST-SUFFIX,czskhb.com,DIRECT
@@ -274,7 +282,6 @@ HOST-SUFFIX,gh-proxy.org,DIRECT
 HOST-SUFFIX,ghproxy.net,DIRECT
 HOST-SUFFIX,gimg0.baidu.com,DIRECT
 HOST-SUFFIX,gitee.com,DIRECT
-HOST-SUFFIX,github.com,DIRECT
 HOST-SUFFIX,h5.xxoo168.org,DIRECT
 HOST-SUFFIX,h5.xxoox96.org,DIRECT
 HOST-SUFFIX,hd.kuktxu.com,DIRECT
@@ -291,7 +298,6 @@ HOST-SUFFIX,honi-moly-yami.mushroomtrack.com,DIRECT
 HOST-SUFFIX,hot-box-gen.mushroomtrack.com,DIRECT
 HOST-SUFFIX,hs-live-cover.msstatic.com,DIRECT
 HOST-SUFFIX,huakui.com,DIRECT
-HOST-SUFFIX,huangguoai.com,DIRECT
 HOST-SUFFIX,huangguoai.me,DIRECT
 HOST-SUFFIX,huawei-baidu-alibaba.henxihuan-ma.top,DIRECT
 HOST-SUFFIX,huyaimg.msstatic.com,DIRECT
@@ -420,6 +426,7 @@ HOST-SUFFIX,media-hls.growcdnssedge.com,DIRECT
 HOST-SUFFIX,media-hls.sacfedge.com,DIRECT
 HOST-SUFFIX,meirentu.club,DIRECT
 HOST-SUFFIX,meizi5.com,DIRECT
+HOST-SUFFIX,mjv015.com,DIRECT
 HOST-SUFFIX,mmbiz.qpic.cn,DIRECT
 HOST-SUFFIX,mmtk-batch-previews.b-cdn.net,DIRECT
 HOST-SUFFIX,mmtk2.com,DIRECT
@@ -576,6 +583,7 @@ HOST-SUFFIX,t0.97img.com,DIRECT
 HOST-SUFFIX,t27.cdn2020.com,DIRECT
 HOST-SUFFIX,t4.wnimg2.cfd,DIRECT
 HOST-SUFFIX,t8.baidu.com,DIRECT
+HOST-SUFFIX,taoo.xyz,DIRECT
 HOST-SUFFIX,thborsejnetsa002la.zztcaigou.com,DIRECT
 HOST-SUFFIX,thu.bnmdquasi.cc,DIRECT
 HOST-SUFFIX,thu.gpcqqmsof.cc,DIRECT
@@ -597,6 +605,7 @@ HOST-SUFFIX,txxkl7s60j.com,DIRECT
 HOST-SUFFIX,tyyswimg2.com,DIRECT
 HOST-SUFFIX,u.shytkjgs.com,DIRECT
 HOST-SUFFIX,ukzyvod3.ukubf5.com,DIRECT
+HOST-SUFFIX,upload18.org,DIRECT
 HOST-SUFFIX,ups.5g.wasu.tv,DIRECT
 HOST-SUFFIX,v.api.aa1.cn,DIRECT
 HOST-SUFFIX,v.fengbao14.com,DIRECT
@@ -672,7 +681,6 @@ HOST-SUFFIX,www.douyu.com,DIRECT
 HOST-SUFFIX,www.dsd900.com,DIRECT
 HOST-SUFFIX,www.dsd900.lol,DIRECT
 HOST-SUFFIX,www.dyg123.net,DIRECT
-HOST-SUFFIX,www.eporner.com,DIRECT
 HOST-SUFFIX,www.free4kporn.com,DIRECT
 HOST-SUFFIX,www.fullhd.to,DIRECT
 HOST-SUFFIX,www.guangyapan.com,DIRECT
