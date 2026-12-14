@@ -1,6 +1,6 @@
 # drpy-node DIRECT (Clash/ClashMeta rule-provider)
-# Updated: 2026-12-14 04:09:26
-# Counts: DIRECT=677
+# Updated: 2026-12-15 04:09:17
+# Counts: DIRECT=680
 
 payload:
   - DOMAIN-SUFFIX,0img.hitv.com
@@ -24,6 +24,7 @@ payload:
   - DOMAIN-SUFFIX,4img.mgtv.com
   - DOMAIN-SUFFIX,4kzn.cc
   - DOMAIN-SUFFIX,525071.com
+  - DOMAIN-SUFFIX,52soutong.com
   - DOMAIN-SUFFIX,56vgj.tkxohouk.cc
   - DOMAIN-SUFFIX,5sing.kugou.com
   - DOMAIN-SUFFIX,618013.xyz
@@ -196,6 +197,7 @@ payload:
   - DOMAIN-SUFFIX,gitee.com
   - DOMAIN-SUFFIX,github.com
   - DOMAIN-SUFFIX,h5.xxoo168.org
+  - DOMAIN-SUFFIX,h5.xxoox96.org
   - DOMAIN-SUFFIX,hd.kuktxu.com
   - DOMAIN-SUFFIX,hhmage.com
   - DOMAIN-SUFFIX,hit.bnmdquasi.cc
@@ -271,7 +273,6 @@ payload:
   - DOMAIN-SUFFIX,imgcn3.bgmbk.tv
   - DOMAIN-SUFFIX,imgcn4.bgmbk.tv
   - DOMAIN-SUFFIX,imge.kugou.com
-  - DOMAIN-SUFFIX,imgpublic.ycomesc.live
   - DOMAIN-SUFFIX,imgs.xiurenys.com
   - DOMAIN-SUFFIX,inews.gtimg.com
   - DOMAIN-SUFFIX,ipajx0.cc
@@ -433,6 +434,7 @@ payload:
   - DOMAIN-SUFFIX,proapi.115.com
   - DOMAIN-SUFFIX,pullhw103.szier2.com
   - DOMAIN-SUFFIX,puui.qpic.cn
+  - DOMAIN-SUFFIX,pwa.yechaoapp.com
   - DOMAIN-SUFFIX,q0.itc.cn
   - DOMAIN-SUFFIX,q3.itc.cn
   - DOMAIN-SUFFIX,q4.itc.cn
@@ -593,6 +595,7 @@ payload:
   - DOMAIN-SUFFIX,www.dsd900.com
   - DOMAIN-SUFFIX,www.dsd900.lol
   - DOMAIN-SUFFIX,www.dyg123.net
+  - DOMAIN-SUFFIX,www.eporner.com
   - DOMAIN-SUFFIX,www.free4kporn.com
   - DOMAIN-SUFFIX,www.fullhd.to
   - DOMAIN-SUFFIX,www.guangyapan.com
