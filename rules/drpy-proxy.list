@@ -1,12 +1,11 @@
 # drpy-node 源站分流规则 (QuantumultX)
-# 更新时间: 2026-12-14 04:09:26
-# 统计: DIRECT=677, PROXY=85
+# 更新时间: 2026-12-15 04:09:17
+# 统计: DIRECT=680, PROXY=80
 
 # 需要代理的域名
 HOST-SUFFIX,123av.com,PROXY
 HOST-SUFFIX,4hu.tv,PROXY
 HOST-SUFFIX,51cg1.com,PROXY
-HOST-SUFFIX,52soutong.com,PROXY
 HOST-SUFFIX,8se.me,PROXY
 HOST-SUFFIX,91nt.com,PROXY
 HOST-SUFFIX,91porn.com,PROXY
@@ -26,7 +25,6 @@ HOST-SUFFIX,cn.xhamster.com,PROXY
 HOST-SUFFIX,encrypted-tbn0.gstatic.com,PROXY
 HOST-SUFFIX,gapi0320.3njzmrx1.com,PROXY
 HOST-SUFFIX,h5.rykamuzw.ink,PROXY
-HOST-SUFFIX,h5.xxoox96.org,PROXY
 HOST-SUFFIX,hsck123.com,PROXY
 HOST-SUFFIX,hsex.icu,PROXY
 HOST-SUFFIX,hstream.moe,PROXY
@@ -48,7 +46,6 @@ HOST-SUFFIX,missav.ai,PROXY
 HOST-SUFFIX,penthousegold.com,PROXY
 HOST-SUFFIX,personalmv.com,PROXY
 HOST-SUFFIX,pic.lzzypic.com,PROXY
-HOST-SUFFIX,pwa.yechaoapp.com,PROXY
 HOST-SUFFIX,raw.shorttv.online,PROXY
 HOST-SUFFIX,rou.video,PROXY
 HOST-SUFFIX,supjav.com,PROXY
@@ -65,7 +62,6 @@ HOST-SUFFIX,www.4kvm.org,PROXY
 HOST-SUFFIX,www.bttwo.net,PROXY
 HOST-SUFFIX,www.dsd.com.se,PROXY
 HOST-SUFFIX,www.dycg66.com,PROXY
-HOST-SUFFIX,www.eporner.com,PROXY
 HOST-SUFFIX,www.google.com,PROXY
 HOST-SUFFIX,www.haijiao.com,PROXY
 HOST-SUFFIX,www.ho5ho.com,PROXY
@@ -77,7 +73,6 @@ HOST-SUFFIX,www.pornlulu.com,PROXY
 HOST-SUFFIX,www.tube8.com,PROXY
 HOST-SUFFIX,www.uaa.com,PROXY
 HOST-SUFFIX,www.uaa001.com,PROXY
-HOST-SUFFIX,www.xsnvshen.com,PROXY
 HOST-SUFFIX,www.xvideos.com,PROXY
 HOST-SUFFIX,www.yeguodj.com,PROXY
 HOST-SUFFIX,xhamster.com,PROXY
@@ -114,6 +109,7 @@ HOST-SUFFIX,4img.hitv.com,DIRECT
 HOST-SUFFIX,4img.mgtv.com,DIRECT
 HOST-SUFFIX,4kzn.cc,DIRECT
 HOST-SUFFIX,525071.com,DIRECT
+HOST-SUFFIX,52soutong.com,DIRECT
 HOST-SUFFIX,56vgj.tkxohouk.cc,DIRECT
 HOST-SUFFIX,5sing.kugou.com,DIRECT
 HOST-SUFFIX,618013.xyz,DIRECT
@@ -286,6 +282,7 @@ HOST-SUFFIX,gimg0.baidu.com,DIRECT
 HOST-SUFFIX,gitee.com,DIRECT
 HOST-SUFFIX,github.com,DIRECT
 HOST-SUFFIX,h5.xxoo168.org,DIRECT
+HOST-SUFFIX,h5.xxoox96.org,DIRECT
 HOST-SUFFIX,hd.kuktxu.com,DIRECT
 HOST-SUFFIX,hhmage.com,DIRECT
 HOST-SUFFIX,hit.bnmdquasi.cc,DIRECT
@@ -361,7 +358,6 @@ HOST-SUFFIX,imgcn2.bgmbk.tv,DIRECT
 HOST-SUFFIX,imgcn3.bgmbk.tv,DIRECT
 HOST-SUFFIX,imgcn4.bgmbk.tv,DIRECT
 HOST-SUFFIX,imge.kugou.com,DIRECT
-HOST-SUFFIX,imgpublic.ycomesc.live,DIRECT
 HOST-SUFFIX,imgs.xiurenys.com,DIRECT
 HOST-SUFFIX,inews.gtimg.com,DIRECT
 HOST-SUFFIX,ipajx0.cc,DIRECT
@@ -523,6 +519,7 @@ HOST-SUFFIX,pppp.642p.com,DIRECT
 HOST-SUFFIX,proapi.115.com,DIRECT
 HOST-SUFFIX,pullhw103.szier2.com,DIRECT
 HOST-SUFFIX,puui.qpic.cn,DIRECT
+HOST-SUFFIX,pwa.yechaoapp.com,DIRECT
 HOST-SUFFIX,q0.itc.cn,DIRECT
 HOST-SUFFIX,q3.itc.cn,DIRECT
 HOST-SUFFIX,q4.itc.cn,DIRECT
@@ -683,6 +680,7 @@ HOST-SUFFIX,www.douyu.com,DIRECT
 HOST-SUFFIX,www.dsd900.com,DIRECT
 HOST-SUFFIX,www.dsd900.lol,DIRECT
 HOST-SUFFIX,www.dyg123.net,DIRECT
+HOST-SUFFIX,www.eporner.com,DIRECT
 HOST-SUFFIX,www.free4kporn.com,DIRECT
 HOST-SUFFIX,www.fullhd.to,DIRECT
 HOST-SUFFIX,www.guangyapan.com,DIRECT
