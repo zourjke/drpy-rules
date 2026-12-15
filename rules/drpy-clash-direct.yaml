@@ -1,6 +1,6 @@
 # drpy-node DIRECT (Clash/ClashMeta rule-provider)
-# Updated: 2026-12-15 04:09:17
-# Counts: DIRECT=680
+# Updated: 2026-12-16 04:11:22
+# Counts: DIRECT=685
 
 payload:
   - DOMAIN-SUFFIX,0img.hitv.com
@@ -212,6 +212,7 @@ payload:
   - DOMAIN-SUFFIX,hot-box-gen.mushroomtrack.com
   - DOMAIN-SUFFIX,hs-live-cover.msstatic.com
   - DOMAIN-SUFFIX,huakui.com
+  - DOMAIN-SUFFIX,huangguoai.com
   - DOMAIN-SUFFIX,huangguoai.me
   - DOMAIN-SUFFIX,huawei-baidu-alibaba.henxihuan-ma.top
   - DOMAIN-SUFFIX,huyaimg.msstatic.com
@@ -317,6 +318,7 @@ payload:
   - DOMAIN-SUFFIX,logo2.babyfirst.cc
   - DOMAIN-SUFFIX,long92.org
   - DOMAIN-SUFFIX,m.360buyimg.com
+  - DOMAIN-SUFFIX,m.caribbeancom.com
   - DOMAIN-SUFFIX,m.douyu.com
   - DOMAIN-SUFFIX,m.ijjxsxzw.com
   - DOMAIN-SUFFIX,m.lrts.me
@@ -476,6 +478,7 @@ payload:
   - DOMAIN-SUFFIX,sjljsla.lkkwip.cn
   - DOMAIN-SUFFIX,slp261028.top
   - DOMAIN-SUFFIX,smmm.bahfn.cn
+  - DOMAIN-SUFFIX,smovie.caribbeancom.com
   - DOMAIN-SUFFIX,snapshots.xcdnpro.com
   - DOMAIN-SUFFIX,space.bilibili.com
   - DOMAIN-SUFFIX,speed.bookmarks.best
@@ -498,6 +501,7 @@ payload:
   - DOMAIN-SUFFIX,t4.wnimg2.cfd
   - DOMAIN-SUFFIX,t8.baidu.com
   - DOMAIN-SUFFIX,taoo.xyz
+  - DOMAIN-SUFFIX,tarimages.caribbeancom.com
   - DOMAIN-SUFFIX,thborsejnetsa002la.zztcaigou.com
   - DOMAIN-SUFFIX,thu.bnmdquasi.cc
   - DOMAIN-SUFFIX,thu.gpcqqmsof.cc
@@ -588,6 +592,7 @@ payload:
   - DOMAIN-SUFFIX,www.9hanju.com
   - DOMAIN-SUFFIX,www.baidu.com
   - DOMAIN-SUFFIX,www.bilibili.com
+  - DOMAIN-SUFFIX,www.caribbeancom.com
   - DOMAIN-SUFFIX,www.dbku.tv
   - DOMAIN-SUFFIX,www.desirewf.cc
   - DOMAIN-SUFFIX,www.dgpengcheng.com
@@ -595,7 +600,6 @@ payload:
   - DOMAIN-SUFFIX,www.dsd900.com
   - DOMAIN-SUFFIX,www.dsd900.lol
   - DOMAIN-SUFFIX,www.dyg123.net
-  - DOMAIN-SUFFIX,www.eporner.com
   - DOMAIN-SUFFIX,www.free4kporn.com
   - DOMAIN-SUFFIX,www.fullhd.to
   - DOMAIN-SUFFIX,www.guangyapan.com
@@ -662,6 +666,7 @@ payload:
   - DOMAIN-SUFFIX,xmhk.7wzx9.com
   - DOMAIN-SUFFIX,xmu.ezgdtehh.com
   - DOMAIN-SUFFIX,xmu.gpcqqmsof.cc
+  - DOMAIN-SUFFIX,xrpm.eu.cc
   - DOMAIN-SUFFIX,xsayang.fun
   - DOMAIN-SUFFIX,xtoey0-1751-ppp.oss-accelerate.aliyuncs.com
   - DOMAIN-SUFFIX,xwang06.com
