@@ -1,6 +1,6 @@
 # drpy-node DIRECT (Clash/ClashMeta rule-provider)
-# Updated: 2026-12-16 04:11:22
-# Counts: DIRECT=685
+# Updated: 2026-12-17 04:10:59
+# Counts: DIRECT=696
 
 payload:
   - DOMAIN-SUFFIX,0img.hitv.com
@@ -112,6 +112,7 @@ payload:
   - DOMAIN-SUFFIX,bunny-wp-pullzone-evkkaifpq7.b-cdn.net
   - DOMAIN-SUFFIX,bunny-wp-pullzone-vmsonbke3o.b-cdn.net
   - DOMAIN-SUFFIX,bus.p2vbviehb.cc
+  - DOMAIN-SUFFIX,c.surrit.com
   - DOMAIN-SUFFIX,c.y.qq.com
   - DOMAIN-SUFFIX,c0.jdbstatic.com
   - DOMAIN-SUFFIX,cam4-hls.xcdnpro.com
@@ -212,6 +213,7 @@ payload:
   - DOMAIN-SUFFIX,hot-box-gen.mushroomtrack.com
   - DOMAIN-SUFFIX,hs-live-cover.msstatic.com
   - DOMAIN-SUFFIX,huakui.com
+  - DOMAIN-SUFFIX,huangguoai.ai
   - DOMAIN-SUFFIX,huangguoai.com
   - DOMAIN-SUFFIX,huangguoai.me
   - DOMAIN-SUFFIX,huawei-baidu-alibaba.henxihuan-ma.top
@@ -224,7 +226,8 @@ payload:
   - DOMAIN-SUFFIX,i0.hdslb.com
   - DOMAIN-SUFFIX,i2.hdslb.com
   - DOMAIN-SUFFIX,i4rr0ru.5jzzq2d8.work
-  - DOMAIN-SUFFIX,igtcqqindd4.icu
+  - DOMAIN-SUFFIX,idx.jzxfay.com
+  - DOMAIN-SUFFIX,idx.ppzaxy.cn
   - DOMAIN-SUFFIX,image-70559.picnjc.qpic.cn
   - DOMAIN-SUFFIX,image.baidu.com
   - DOMAIN-SUFFIX,image.huyajs.com
@@ -277,6 +280,7 @@ payload:
   - DOMAIN-SUFFIX,imgs.xiurenys.com
   - DOMAIN-SUFFIX,inews.gtimg.com
   - DOMAIN-SUFFIX,ipajx0.cc
+  - DOMAIN-SUFFIX,iqqab.com
   - DOMAIN-SUFFIX,iqqah.com
   - DOMAIN-SUFFIX,is1-ssl.mzstatic.com
   - DOMAIN-SUFFIX,j741f6c110b3cf.xyz
@@ -284,6 +288,8 @@ payload:
   - DOMAIN-SUFFIX,j8789198fa66b8.xyz
   - DOMAIN-SUFFIX,jav.place
   - DOMAIN-SUFFIX,javplayer.cc
+  - DOMAIN-SUFFIX,javplaypro.cc
+  - DOMAIN-SUFFIX,javranking.cc
   - DOMAIN-SUFFIX,jdforrepam.com
   - DOMAIN-SUFFIX,jlu.ezgdtehh.com
   - DOMAIN-SUFFIX,jm92swf.s1002.xrea.com
@@ -344,6 +350,7 @@ payload:
   - DOMAIN-SUFFIX,meizi5.com
   - DOMAIN-SUFFIX,mjv015.com
   - DOMAIN-SUFFIX,mmbiz.qpic.cn
+  - DOMAIN-SUFFIX,mmt.maimaitom.com
   - DOMAIN-SUFFIX,mmtk-batch-previews.b-cdn.net
   - DOMAIN-SUFFIX,mmtk2.com
   - DOMAIN-SUFFIX,mobileso.bz.mgtv.com
@@ -355,6 +362,7 @@ payload:
   - DOMAIN-SUFFIX,mvp.desirewf.cc
   - DOMAIN-SUFFIX,new.niaopic.com
   - DOMAIN-SUFFIX,new.strah.tv
+  - DOMAIN-SUFFIX,nla.maimaitom.com
   - DOMAIN-SUFFIX,nnyy.la
   - DOMAIN-SUFFIX,novel.snssdk.com
   - DOMAIN-SUFFIX,obs.3688baihuo.com
@@ -422,6 +430,7 @@ payload:
   - DOMAIN-SUFFIX,pic7.iqiyipic.com
   - DOMAIN-SUFFIX,pic8.iqiyipic.com
   - DOMAIN-SUFFIX,pic9.iqiyipic.com
+  - DOMAIN-SUFFIX,pics.dmm.co.jp
   - DOMAIN-SUFFIX,pix-cdn77.phncdn.com
   - DOMAIN-SUFFIX,pix-fl.phncdn.com
   - DOMAIN-SUFFIX,play.hhuus.com
@@ -471,6 +480,8 @@ payload:
   - DOMAIN-SUFFIX,search.youku.com
   - DOMAIN-SUFFIX,seeklogo.com
   - DOMAIN-SUFFIX,seep.eu.org
+  - DOMAIN-SUFFIX,segs.jzxfay.com
+  - DOMAIN-SUFFIX,segs.ppzaxy.cn
   - DOMAIN-SUFFIX,sf1-cdn-tos.huoshanstatic.com
   - DOMAIN-SUFFIX,shandianpic.vip
   - DOMAIN-SUFFIX,share.feijipan.com
@@ -486,8 +497,10 @@ payload:
   - DOMAIN-SUFFIX,static-proxy.strpst.com
   - DOMAIN-SUFFIX,static-tw.baozimh.com
   - DOMAIN-SUFFIX,static.iyf.tv
+  - DOMAIN-SUFFIX,static.javranking.cc
   - DOMAIN-SUFFIX,static.tripdata.app
   - DOMAIN-SUFFIX,static.wikia.nocookie.net
+  - DOMAIN-SUFFIX,static.yiyuecehua.com
   - DOMAIN-SUFFIX,static.ymvid.com
   - DOMAIN-SUFFIX,store.externulls.com
   - DOMAIN-SUFFIX,surrit.com
@@ -500,8 +513,9 @@ payload:
   - DOMAIN-SUFFIX,t27.cdn2020.com
   - DOMAIN-SUFFIX,t4.wnimg2.cfd
   - DOMAIN-SUFFIX,t8.baidu.com
-  - DOMAIN-SUFFIX,taoo.xyz
   - DOMAIN-SUFFIX,tarimages.caribbeancom.com
+  - DOMAIN-SUFFIX,tbrapi.vktprq.cn
+  - DOMAIN-SUFFIX,tbrapi.zrsafah.com
   - DOMAIN-SUFFIX,thborsejnetsa002la.zztcaigou.com
   - DOMAIN-SUFFIX,thu.bnmdquasi.cc
   - DOMAIN-SUFFIX,thu.gpcqqmsof.cc
@@ -595,7 +609,6 @@ payload:
   - DOMAIN-SUFFIX,www.caribbeancom.com
   - DOMAIN-SUFFIX,www.dbku.tv
   - DOMAIN-SUFFIX,www.desirewf.cc
-  - DOMAIN-SUFFIX,www.dgpengcheng.com
   - DOMAIN-SUFFIX,www.douyu.com
   - DOMAIN-SUFFIX,www.dsd900.com
   - DOMAIN-SUFFIX,www.dsd900.lol
@@ -650,7 +663,6 @@ payload:
   - DOMAIN-SUFFIX,wx2.sinaimg.cn
   - DOMAIN-SUFFIX,wzzqlm.erbaiwulaoge.com
   - DOMAIN-SUFFIX,x-novel.com
-  - DOMAIN-SUFFIX,x0j1b8o6e9l2b3.com
   - DOMAIN-SUFFIX,xbo.xn--fhqv92p.com
   - DOMAIN-SUFFIX,xbo.xn--kcrp02i.com
   - DOMAIN-SUFFIX,xbo.xn--uw0as83a.com
@@ -666,7 +678,6 @@ payload:
   - DOMAIN-SUFFIX,xmhk.7wzx9.com
   - DOMAIN-SUFFIX,xmu.ezgdtehh.com
   - DOMAIN-SUFFIX,xmu.gpcqqmsof.cc
-  - DOMAIN-SUFFIX,xrpm.eu.cc
   - DOMAIN-SUFFIX,xsayang.fun
   - DOMAIN-SUFFIX,xtoey0-1751-ppp.oss-accelerate.aliyuncs.com
   - DOMAIN-SUFFIX,xwang06.com
