@@ -1,6 +1,6 @@
 # drpy-node 源站分流规则 (QuantumultX)
-# 更新时间: 2026-12-16 04:11:22
-# 统计: DIRECT=685, PROXY=49
+# 更新时间: 2026-12-17 04:10:59
+# 统计: DIRECT=696, PROXY=63
 
 # 需要代理的域名
 HOST-SUFFIX,123av.com,PROXY
@@ -12,24 +12,38 @@ HOST-SUFFIX,91porn.com,PROXY
 HOST-SUFFIX,91porn01.cc,PROXY
 HOST-SUFFIX,91shenshi.com,PROXY
 HOST-SUFFIX,a.91kp.net,PROXY
-HOST-SUFFIX,api.ok.ru,PROXY
-HOST-SUFFIX,hsck123.com,PROXY
-HOST-SUFFIX,hsex.icu,PROXY
-HOST-SUFFIX,huangguoai.ai,PROXY
+HOST-SUFFIX,api1.cszmys.com,PROXY
+HOST-SUFFIX,bh5873.top,PROXY
+HOST-SUFFIX,cloudflare-dns.com,PROXY
+HOST-SUFFIX,gapi0320.3njzmrx1.com,PROXY
+HOST-SUFFIX,h5.rykamuzw.ink,PROXY
 HOST-SUFFIX,huanyu-proxy.daoyufan.workers.dev,PROXY
-HOST-SUFFIX,i.pinimg.com,PROXY
+HOST-SUFFIX,img.lzzyimg.com,PROXY
 HOST-SUFFIX,imgpublic.ycomesc.live,PROXY
-HOST-SUFFIX,supjav.com,PROXY
+HOST-SUFFIX,iqqtv.net,PROXY
+HOST-SUFFIX,javdb.com,PROXY
+HOST-SUFFIX,javdb580.com,PROXY
+HOST-SUFFIX,jsonbfq1.cszmys.com,PROXY
+HOST-SUFFIX,missav.ai,PROXY
+HOST-SUFFIX,missav123.com,PROXY
+HOST-SUFFIX,ncp.maimaitom.com,PROXY
+HOST-SUFFIX,penthousegold.com,PROXY
+HOST-SUFFIX,personalmv.com,PROXY
+HOST-SUFFIX,sukebei.nyaa.si,PROXY
+HOST-SUFFIX,t.061899.xyz,PROXY
 HOST-SUFFIX,upload.wikimedia.org,PROXY
 HOST-SUFFIX,video.beeg.com,PROXY
+HOST-SUFFIX,videos1.cszmys.com,PROXY
 HOST-SUFFIX,vpnpick.com,PROXY
 HOST-SUFFIX,wanwuu.com,PROXY
 HOST-SUFFIX,whos.tv,PROXY
+HOST-SUFFIX,www.1pondo.tv,PROXY
 HOST-SUFFIX,www.4kcz.com,PROXY
 HOST-SUFFIX,www.4kvm.org,PROXY
 HOST-SUFFIX,www.bttwo.net,PROXY
 HOST-SUFFIX,www.dsd.com.se,PROXY
 HOST-SUFFIX,www.dycg66.com,PROXY
+HOST-SUFFIX,www.eporner.com,PROXY
 HOST-SUFFIX,www.google.com,PROXY
 HOST-SUFFIX,www.haijiao.com,PROXY
 HOST-SUFFIX,www.ho5ho.com,PROXY
@@ -166,6 +180,7 @@ HOST-SUFFIX,bts-image.xyzcdn.net,DIRECT
 HOST-SUFFIX,bunny-wp-pullzone-evkkaifpq7.b-cdn.net,DIRECT
 HOST-SUFFIX,bunny-wp-pullzone-vmsonbke3o.b-cdn.net,DIRECT
 HOST-SUFFIX,bus.p2vbviehb.cc,DIRECT
+HOST-SUFFIX,c.surrit.com,DIRECT
 HOST-SUFFIX,c.y.qq.com,DIRECT
 HOST-SUFFIX,c0.jdbstatic.com,DIRECT
 HOST-SUFFIX,cam4-hls.xcdnpro.com,DIRECT
@@ -266,6 +281,7 @@ HOST-SUFFIX,honi-moly-yami.mushroomtrack.com,DIRECT
 HOST-SUFFIX,hot-box-gen.mushroomtrack.com,DIRECT
 HOST-SUFFIX,hs-live-cover.msstatic.com,DIRECT
 HOST-SUFFIX,huakui.com,DIRECT
+HOST-SUFFIX,huangguoai.ai,DIRECT
 HOST-SUFFIX,huangguoai.com,DIRECT
 HOST-SUFFIX,huangguoai.me,DIRECT
 HOST-SUFFIX,huawei-baidu-alibaba.henxihuan-ma.top,DIRECT
@@ -278,7 +294,8 @@ HOST-SUFFIX,i.tuiimg.net,DIRECT
 HOST-SUFFIX,i0.hdslb.com,DIRECT
 HOST-SUFFIX,i2.hdslb.com,DIRECT
 HOST-SUFFIX,i4rr0ru.5jzzq2d8.work,DIRECT
-HOST-SUFFIX,igtcqqindd4.icu,DIRECT
+HOST-SUFFIX,idx.jzxfay.com,DIRECT
+HOST-SUFFIX,idx.ppzaxy.cn,DIRECT
 HOST-SUFFIX,image-70559.picnjc.qpic.cn,DIRECT
 HOST-SUFFIX,image.baidu.com,DIRECT
 HOST-SUFFIX,image.huyajs.com,DIRECT
@@ -331,6 +348,7 @@ HOST-SUFFIX,imge.kugou.com,DIRECT
 HOST-SUFFIX,imgs.xiurenys.com,DIRECT
 HOST-SUFFIX,inews.gtimg.com,DIRECT
 HOST-SUFFIX,ipajx0.cc,DIRECT
+HOST-SUFFIX,iqqab.com,DIRECT
 HOST-SUFFIX,iqqah.com,DIRECT
 HOST-SUFFIX,is1-ssl.mzstatic.com,DIRECT
 HOST-SUFFIX,j741f6c110b3cf.xyz,DIRECT
@@ -338,6 +356,8 @@ HOST-SUFFIX,j818754ac1fdc8.xyz,DIRECT
 HOST-SUFFIX,j8789198fa66b8.xyz,DIRECT
 HOST-SUFFIX,jav.place,DIRECT
 HOST-SUFFIX,javplayer.cc,DIRECT
+HOST-SUFFIX,javplaypro.cc,DIRECT
+HOST-SUFFIX,javranking.cc,DIRECT
 HOST-SUFFIX,jdforrepam.com,DIRECT
 HOST-SUFFIX,jlu.ezgdtehh.com,DIRECT
 HOST-SUFFIX,jm92swf.s1002.xrea.com,DIRECT
@@ -398,6 +418,7 @@ HOST-SUFFIX,meirentu.club,DIRECT
 HOST-SUFFIX,meizi5.com,DIRECT
 HOST-SUFFIX,mjv015.com,DIRECT
 HOST-SUFFIX,mmbiz.qpic.cn,DIRECT
+HOST-SUFFIX,mmt.maimaitom.com,DIRECT
 HOST-SUFFIX,mmtk-batch-previews.b-cdn.net,DIRECT
 HOST-SUFFIX,mmtk2.com,DIRECT
 HOST-SUFFIX,mobileso.bz.mgtv.com,DIRECT
@@ -409,6 +430,7 @@ HOST-SUFFIX,music.163.com,DIRECT
 HOST-SUFFIX,mvp.desirewf.cc,DIRECT
 HOST-SUFFIX,new.niaopic.com,DIRECT
 HOST-SUFFIX,new.strah.tv,DIRECT
+HOST-SUFFIX,nla.maimaitom.com,DIRECT
 HOST-SUFFIX,nnyy.la,DIRECT
 HOST-SUFFIX,novel.snssdk.com,DIRECT
 HOST-SUFFIX,obs.3688baihuo.com,DIRECT
@@ -476,6 +498,7 @@ HOST-SUFFIX,pic6.iqiyipic.com,DIRECT
 HOST-SUFFIX,pic7.iqiyipic.com,DIRECT
 HOST-SUFFIX,pic8.iqiyipic.com,DIRECT
 HOST-SUFFIX,pic9.iqiyipic.com,DIRECT
+HOST-SUFFIX,pics.dmm.co.jp,DIRECT
 HOST-SUFFIX,pix-cdn77.phncdn.com,DIRECT
 HOST-SUFFIX,pix-fl.phncdn.com,DIRECT
 HOST-SUFFIX,play.hhuus.com,DIRECT
@@ -525,6 +548,8 @@ HOST-SUFFIX,search.bilibili.com,DIRECT
 HOST-SUFFIX,search.youku.com,DIRECT
 HOST-SUFFIX,seeklogo.com,DIRECT
 HOST-SUFFIX,seep.eu.org,DIRECT
+HOST-SUFFIX,segs.jzxfay.com,DIRECT
+HOST-SUFFIX,segs.ppzaxy.cn,DIRECT
 HOST-SUFFIX,sf1-cdn-tos.huoshanstatic.com,DIRECT
 HOST-SUFFIX,shandianpic.vip,DIRECT
 HOST-SUFFIX,share.feijipan.com,DIRECT
@@ -540,8 +565,10 @@ HOST-SUFFIX,sssm.bahfn.cn,DIRECT
 HOST-SUFFIX,static-proxy.strpst.com,DIRECT
 HOST-SUFFIX,static-tw.baozimh.com,DIRECT
 HOST-SUFFIX,static.iyf.tv,DIRECT
+HOST-SUFFIX,static.javranking.cc,DIRECT
 HOST-SUFFIX,static.tripdata.app,DIRECT
 HOST-SUFFIX,static.wikia.nocookie.net,DIRECT
+HOST-SUFFIX,static.yiyuecehua.com,DIRECT
 HOST-SUFFIX,static.ymvid.com,DIRECT
 HOST-SUFFIX,store.externulls.com,DIRECT
 HOST-SUFFIX,surrit.com,DIRECT
@@ -554,8 +581,9 @@ HOST-SUFFIX,t0.97img.com,DIRECT
 HOST-SUFFIX,t27.cdn2020.com,DIRECT
 HOST-SUFFIX,t4.wnimg2.cfd,DIRECT
 HOST-SUFFIX,t8.baidu.com,DIRECT
-HOST-SUFFIX,taoo.xyz,DIRECT
 HOST-SUFFIX,tarimages.caribbeancom.com,DIRECT
+HOST-SUFFIX,tbrapi.vktprq.cn,DIRECT
+HOST-SUFFIX,tbrapi.zrsafah.com,DIRECT
 HOST-SUFFIX,thborsejnetsa002la.zztcaigou.com,DIRECT
 HOST-SUFFIX,thu.bnmdquasi.cc,DIRECT
 HOST-SUFFIX,thu.gpcqqmsof.cc,DIRECT
@@ -649,7 +677,6 @@ HOST-SUFFIX,www.bilibili.com,DIRECT
 HOST-SUFFIX,www.caribbeancom.com,DIRECT
 HOST-SUFFIX,www.dbku.tv,DIRECT
 HOST-SUFFIX,www.desirewf.cc,DIRECT
-HOST-SUFFIX,www.dgpengcheng.com,DIRECT
 HOST-SUFFIX,www.douyu.com,DIRECT
 HOST-SUFFIX,www.dsd900.com,DIRECT
 HOST-SUFFIX,www.dsd900.lol,DIRECT
@@ -704,7 +731,6 @@ HOST-SUFFIX,www.zpcxb.com,DIRECT
 HOST-SUFFIX,wx2.sinaimg.cn,DIRECT
 HOST-SUFFIX,wzzqlm.erbaiwulaoge.com,DIRECT
 HOST-SUFFIX,x-novel.com,DIRECT
-HOST-SUFFIX,x0j1b8o6e9l2b3.com,DIRECT
 HOST-SUFFIX,xbo.xn--fhqv92p.com,DIRECT
 HOST-SUFFIX,xbo.xn--kcrp02i.com,DIRECT
 HOST-SUFFIX,xbo.xn--uw0as83a.com,DIRECT
@@ -720,7 +746,6 @@ HOST-SUFFIX,xl.xltupian.com,DIRECT
 HOST-SUFFIX,xmhk.7wzx9.com,DIRECT
 HOST-SUFFIX,xmu.ezgdtehh.com,DIRECT
 HOST-SUFFIX,xmu.gpcqqmsof.cc,DIRECT
-HOST-SUFFIX,xrpm.eu.cc,DIRECT
 HOST-SUFFIX,xsayang.fun,DIRECT
 HOST-SUFFIX,xtoey0-1751-ppp.oss-accelerate.aliyuncs.com,DIRECT
 HOST-SUFFIX,xwang06.com,DIRECT
