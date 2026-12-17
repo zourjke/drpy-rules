@@ -1,6 +1,6 @@
 # drpy-node DIRECT (Clash/ClashMeta rule-provider)
-# Updated: 2026-12-17 04:10:59
-# Counts: DIRECT=696
+# Updated: 2026-12-18 04:09:32
+# Counts: DIRECT=699
 
 payload:
   - DOMAIN-SUFFIX,0img.hitv.com
@@ -24,7 +24,6 @@ payload:
   - DOMAIN-SUFFIX,4img.mgtv.com
   - DOMAIN-SUFFIX,4kzn.cc
   - DOMAIN-SUFFIX,525071.com
-  - DOMAIN-SUFFIX,52soutong.com
   - DOMAIN-SUFFIX,56vgj.tkxohouk.cc
   - DOMAIN-SUFFIX,5sing.kugou.com
   - DOMAIN-SUFFIX,618013.xyz
@@ -40,13 +39,11 @@ payload:
   - DOMAIN-SUFFIX,ab.xjjkdfw4.sbs
   - DOMAIN-SUFFIX,acs.youku.com
   - DOMAIN-SUFFIX,adult-tv-channels.com
-  - DOMAIN-SUFFIX,agency.bjidvlyog.com
   - DOMAIN-SUFFIX,aigua.tv
   - DOMAIN-SUFFIX,aiimg.syyaann.com
   - DOMAIN-SUFFIX,aikanzy.com
   - DOMAIN-SUFFIX,ali-img.kaiyanapp.com
   - DOMAIN-SUFFIX,ali2.a.kwimgs.com
-  - DOMAIN-SUFFIX,alone.cmxzettb.com
   - DOMAIN-SUFFIX,alone.eeqvkpoh.cc
   - DOMAIN-SUFFIX,alter.tkxohouk.cc
   - DOMAIN-SUFFIX,api-bc.wtzw.com
@@ -214,7 +211,6 @@ payload:
   - DOMAIN-SUFFIX,hs-live-cover.msstatic.com
   - DOMAIN-SUFFIX,huakui.com
   - DOMAIN-SUFFIX,huangguoai.ai
-  - DOMAIN-SUFFIX,huangguoai.com
   - DOMAIN-SUFFIX,huangguoai.me
   - DOMAIN-SUFFIX,huawei-baidu-alibaba.henxihuan-ma.top
   - DOMAIN-SUFFIX,huyaimg.msstatic.com
@@ -228,6 +224,7 @@ payload:
   - DOMAIN-SUFFIX,i4rr0ru.5jzzq2d8.work
   - DOMAIN-SUFFIX,idx.jzxfay.com
   - DOMAIN-SUFFIX,idx.ppzaxy.cn
+  - DOMAIN-SUFFIX,igtcqqindd4.icu
   - DOMAIN-SUFFIX,image-70559.picnjc.qpic.cn
   - DOMAIN-SUFFIX,image.baidu.com
   - DOMAIN-SUFFIX,image.huyajs.com
@@ -513,6 +510,7 @@ payload:
   - DOMAIN-SUFFIX,t27.cdn2020.com
   - DOMAIN-SUFFIX,t4.wnimg2.cfd
   - DOMAIN-SUFFIX,t8.baidu.com
+  - DOMAIN-SUFFIX,taoo.xyz
   - DOMAIN-SUFFIX,tarimages.caribbeancom.com
   - DOMAIN-SUFFIX,tbrapi.vktprq.cn
   - DOMAIN-SUFFIX,tbrapi.zrsafah.com
@@ -609,9 +607,11 @@ payload:
   - DOMAIN-SUFFIX,www.caribbeancom.com
   - DOMAIN-SUFFIX,www.dbku.tv
   - DOMAIN-SUFFIX,www.desirewf.cc
+  - DOMAIN-SUFFIX,www.dgpengcheng.com
   - DOMAIN-SUFFIX,www.douyu.com
   - DOMAIN-SUFFIX,www.dsd900.com
   - DOMAIN-SUFFIX,www.dsd900.lol
+  - DOMAIN-SUFFIX,www.dycg66.com
   - DOMAIN-SUFFIX,www.dyg123.net
   - DOMAIN-SUFFIX,www.free4kporn.com
   - DOMAIN-SUFFIX,www.fullhd.to
@@ -646,6 +646,7 @@ payload:
   - DOMAIN-SUFFIX,www.sudugu.org
   - DOMAIN-SUFFIX,www.suduguu.com
   - DOMAIN-SUFFIX,www.tuxiaobei.com
+  - DOMAIN-SUFFIX,www.twtvcdn.com
   - DOMAIN-SUFFIX,www.tyqyyw.com
   - DOMAIN-SUFFIX,www.uvod.tv
   - DOMAIN-SUFFIX,www.videosatservice.eu
@@ -663,6 +664,7 @@ payload:
   - DOMAIN-SUFFIX,wx2.sinaimg.cn
   - DOMAIN-SUFFIX,wzzqlm.erbaiwulaoge.com
   - DOMAIN-SUFFIX,x-novel.com
+  - DOMAIN-SUFFIX,x0j1b8o6e9l2b3.com
   - DOMAIN-SUFFIX,xbo.xn--fhqv92p.com
   - DOMAIN-SUFFIX,xbo.xn--kcrp02i.com
   - DOMAIN-SUFFIX,xbo.xn--uw0as83a.com
@@ -692,6 +694,7 @@ payload:
   - DOMAIN-SUFFIX,ynztctv.com
   - DOMAIN-SUFFIX,yuan.dhuqh.com
   - DOMAIN-SUFFIX,yyaq12.hyoeiqyrcp.top
+  - DOMAIN-SUFFIX,zh.cam4.com
   - DOMAIN-SUFFIX,zh.stripchat.global
   - DOMAIN-SUFFIX,zh.stripol.com
   - DOMAIN-SUFFIX,zhsnust.lkkwip.cn
