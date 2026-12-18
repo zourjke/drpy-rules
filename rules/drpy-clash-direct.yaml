@@ -1,5 +1,5 @@
 # drpy-node DIRECT (Clash/ClashMeta rule-provider)
-# Updated: 2026-12-18 04:09:32
+# Updated: 2026-12-19 04:09:55
 # Counts: DIRECT=699
 
 payload:
@@ -24,6 +24,7 @@ payload:
   - DOMAIN-SUFFIX,4img.mgtv.com
   - DOMAIN-SUFFIX,4kzn.cc
   - DOMAIN-SUFFIX,525071.com
+  - DOMAIN-SUFFIX,52soutong.com
   - DOMAIN-SUFFIX,56vgj.tkxohouk.cc
   - DOMAIN-SUFFIX,5sing.kugou.com
   - DOMAIN-SUFFIX,618013.xyz
@@ -39,11 +40,13 @@ payload:
   - DOMAIN-SUFFIX,ab.xjjkdfw4.sbs
   - DOMAIN-SUFFIX,acs.youku.com
   - DOMAIN-SUFFIX,adult-tv-channels.com
+  - DOMAIN-SUFFIX,agency.bjidvlyog.com
   - DOMAIN-SUFFIX,aigua.tv
   - DOMAIN-SUFFIX,aiimg.syyaann.com
   - DOMAIN-SUFFIX,aikanzy.com
   - DOMAIN-SUFFIX,ali-img.kaiyanapp.com
   - DOMAIN-SUFFIX,ali2.a.kwimgs.com
+  - DOMAIN-SUFFIX,alone.cmxzettb.com
   - DOMAIN-SUFFIX,alone.eeqvkpoh.cc
   - DOMAIN-SUFFIX,alter.tkxohouk.cc
   - DOMAIN-SUFFIX,api-bc.wtzw.com
@@ -58,6 +61,7 @@ payload:
   - DOMAIN-SUFFIX,api.dbokutv.com
   - DOMAIN-SUFFIX,api.drama.9ddm.com
   - DOMAIN-SUFFIX,api.feijipan.com
+  - DOMAIN-SUFFIX,api.hclyz.com
   - DOMAIN-SUFFIX,api.huangju.net
   - DOMAIN-SUFFIX,api.internal.temp-mail.io
   - DOMAIN-SUFFIX,api.ipajx0.cc
@@ -135,7 +139,6 @@ payload:
   - DOMAIN-SUFFIX,chaquo.com
   - DOMAIN-SUFFIX,citapa.com
   - DOMAIN-SUFFIX,cj.lianfaka.com
-  - DOMAIN-SUFFIX,cjhecnimg.jiekrrj.cn
   - DOMAIN-SUFFIX,clasdddojigmdon.htadim.com
   - DOMAIN-SUFFIX,cllcfqlhyl.tpym263.cc
   - DOMAIN-SUFFIX,cmsyt.lyyytv.cn
@@ -171,7 +174,6 @@ payload:
   - DOMAIN-SUFFIX,ec-sccd-cu-01-02.bilivideo.com
   - DOMAIN-SUFFIX,edge-hls.doppiocdn.com
   - DOMAIN-SUFFIX,edge-hls.doppiocdn.net
-  - DOMAIN-SUFFIX,edge-hls.growcdnssedge.com
   - DOMAIN-SUFFIX,edge-hls.sacfedge.com
   - DOMAIN-SUFFIX,edge8-lax.live.mmcdn.com
   - DOMAIN-SUFFIX,edge9-lax.live.mmcdn.com
@@ -195,7 +197,6 @@ payload:
   - DOMAIN-SUFFIX,gitee.com
   - DOMAIN-SUFFIX,github.com
   - DOMAIN-SUFFIX,h5.xxoo168.org
-  - DOMAIN-SUFFIX,h5.xxoox96.org
   - DOMAIN-SUFFIX,hd.kuktxu.com
   - DOMAIN-SUFFIX,hhmage.com
   - DOMAIN-SUFFIX,hit.bnmdquasi.cc
@@ -210,7 +211,6 @@ payload:
   - DOMAIN-SUFFIX,hot-box-gen.mushroomtrack.com
   - DOMAIN-SUFFIX,hs-live-cover.msstatic.com
   - DOMAIN-SUFFIX,huakui.com
-  - DOMAIN-SUFFIX,huangguoai.ai
   - DOMAIN-SUFFIX,huangguoai.me
   - DOMAIN-SUFFIX,huawei-baidu-alibaba.henxihuan-ma.top
   - DOMAIN-SUFFIX,huyaimg.msstatic.com
@@ -277,7 +277,6 @@ payload:
   - DOMAIN-SUFFIX,imgs.xiurenys.com
   - DOMAIN-SUFFIX,inews.gtimg.com
   - DOMAIN-SUFFIX,ipajx0.cc
-  - DOMAIN-SUFFIX,iqqab.com
   - DOMAIN-SUFFIX,iqqah.com
   - DOMAIN-SUFFIX,is1-ssl.mzstatic.com
   - DOMAIN-SUFFIX,j741f6c110b3cf.xyz
@@ -613,6 +612,7 @@ payload:
   - DOMAIN-SUFFIX,www.dsd900.lol
   - DOMAIN-SUFFIX,www.dycg66.com
   - DOMAIN-SUFFIX,www.dyg123.net
+  - DOMAIN-SUFFIX,www.eporner.com
   - DOMAIN-SUFFIX,www.free4kporn.com
   - DOMAIN-SUFFIX,www.fullhd.to
   - DOMAIN-SUFFIX,www.guangyapan.com
@@ -658,6 +658,7 @@ payload:
   - DOMAIN-SUFFIX,www.xjjkdfw4.sbs
   - DOMAIN-SUFFIX,www.xn--wcv59z.com
   - DOMAIN-SUFFIX,www.xnhrsb.com
+  - DOMAIN-SUFFIX,www.yeguodj.com
   - DOMAIN-SUFFIX,www.ymvid.com
   - DOMAIN-SUFFIX,www.youku.com
   - DOMAIN-SUFFIX,www.zpcxb.com
@@ -694,7 +695,6 @@ payload:
   - DOMAIN-SUFFIX,ynztctv.com
   - DOMAIN-SUFFIX,yuan.dhuqh.com
   - DOMAIN-SUFFIX,yyaq12.hyoeiqyrcp.top
-  - DOMAIN-SUFFIX,zh.cam4.com
   - DOMAIN-SUFFIX,zh.stripchat.global
   - DOMAIN-SUFFIX,zh.stripol.com
   - DOMAIN-SUFFIX,zhsnust.lkkwip.cn
