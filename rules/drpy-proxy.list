@@ -1,6 +1,6 @@
 # drpy-node 源站分流规则 (QuantumultX)
-# 更新时间: 2026-12-21 04:09:14
-# 统计: DIRECT=698, PROXY=86
+# 更新时间: 2026-12-22 04:09:34
+# 统计: DIRECT=697, PROXY=90
 
 # 需要代理的域名
 HOST-SUFFIX,123av.com,PROXY
@@ -46,6 +46,7 @@ HOST-SUFFIX,luyitian.com,PROXY
 HOST-SUFFIX,missav.ai,PROXY
 HOST-SUFFIX,missav123.com,PROXY
 HOST-SUFFIX,ncp.maimaitom.com,PROXY
+HOST-SUFFIX,okporntv.com,PROXY
 HOST-SUFFIX,penthousegold.com,PROXY
 HOST-SUFFIX,personalmv.com,PROXY
 HOST-SUFFIX,pic.lzzypic.com,PROXY
@@ -54,6 +55,7 @@ HOST-SUFFIX,rou.video,PROXY
 HOST-SUFFIX,sukebei.nyaa.si,PROXY
 HOST-SUFFIX,supjav.com,PROXY
 HOST-SUFFIX,t.061899.xyz,PROXY
+HOST-SUFFIX,tju.bnmdquasi.cc,PROXY
 HOST-SUFFIX,tw.xiaoyakankan.com,PROXY
 HOST-SUFFIX,upload.wikimedia.org,PROXY
 HOST-SUFFIX,video.beeg.com,PROXY
@@ -66,6 +68,7 @@ HOST-SUFFIX,www.4kcz.com,PROXY
 HOST-SUFFIX,www.4kvm.org,PROXY
 HOST-SUFFIX,www.bttwo.net,PROXY
 HOST-SUFFIX,www.dsd.com.se,PROXY
+HOST-SUFFIX,www.dycg66.com,PROXY
 HOST-SUFFIX,www.eporner.com,PROXY
 HOST-SUFFIX,www.google.com,PROXY
 HOST-SUFFIX,www.haijiao.com,PROXY
@@ -80,6 +83,7 @@ HOST-SUFFIX,www.uaa.com,PROXY
 HOST-SUFFIX,www.uaa001.com,PROXY
 HOST-SUFFIX,www.xsnvshen.com,PROXY
 HOST-SUFFIX,www.xvideos.com,PROXY
+HOST-SUFFIX,www.yeguodj.com,PROXY
 HOST-SUFFIX,xhamster.com,PROXY
 HOST-SUFFIX,xiaoyakankan.com,PROXY
 HOST-SUFFIX,xqjzvcvt.top,PROXY
@@ -242,6 +246,7 @@ HOST-SUFFIX,d2g44ha76f4f11.cloudfront.net,DIRECT
 HOST-SUFFIX,d2huxeowqcrhxe.cloudfront.net,DIRECT
 HOST-SUFFIX,d2jgz4wrcczusu.cloudfront.net,DIRECT
 HOST-SUFFIX,d2tw9uw5rogvdw.cloudfront.net,DIRECT
+HOST-SUFFIX,d2vhxvcmb0s63e.cloudfront.net,DIRECT
 HOST-SUFFIX,d2wexzpo1hxhi0.cloudfront.net,DIRECT
 HOST-SUFFIX,d30zcqlpvg6j0s.cloudfront.net,DIRECT
 HOST-SUFFIX,d34vyrelvmcjzt.cloudfront.net,DIRECT
@@ -290,12 +295,12 @@ HOST-SUFFIX,gimg0.baidu.com,DIRECT
 HOST-SUFFIX,gitee.com,DIRECT
 HOST-SUFFIX,github.com,DIRECT
 HOST-SUFFIX,h5.xxoo168.org,DIRECT
+HOST-SUFFIX,h5.xxoox96.org,DIRECT
 HOST-SUFFIX,hd.kuktxu.com,DIRECT
 HOST-SUFFIX,hhmage.com,DIRECT
 HOST-SUFFIX,hit.bnmdquasi.cc,DIRECT
 HOST-SUFFIX,hktpwzsts.lkkwip.cn,DIRECT
 HOST-SUFFIX,hls.bgzzal.cn,DIRECT
-HOST-SUFFIX,hlsapp.gyezbp.cn,DIRECT
 HOST-SUFFIX,hn.bfvvs.com,DIRECT
 HOST-SUFFIX,ho5hocdn1.b-cdn.net,DIRECT
 HOST-SUFFIX,hongguoduanju.com,DIRECT
@@ -412,6 +417,7 @@ HOST-SUFFIX,llsp2.洛阳it商城.com,DIRECT
 HOST-SUFFIX,log.snssdk.com,DIRECT
 HOST-SUFFIX,logo2.babyfirst.cc,DIRECT
 HOST-SUFFIX,long92.org,DIRECT
+HOST-SUFFIX,lxtx.us.ci,DIRECT
 HOST-SUFFIX,m.360buyimg.com,DIRECT
 HOST-SUFFIX,m.caribbeancom.com,DIRECT
 HOST-SUFFIX,m.douyu.com,DIRECT
@@ -437,7 +443,6 @@ HOST-SUFFIX,media-hls.growcdnssedge.com,DIRECT
 HOST-SUFFIX,media-hls.sacfedge.com,DIRECT
 HOST-SUFFIX,meirentu.club,DIRECT
 HOST-SUFFIX,meizi5.com,DIRECT
-HOST-SUFFIX,mjv015.com,DIRECT
 HOST-SUFFIX,mmbiz.qpic.cn,DIRECT
 HOST-SUFFIX,mmt.maimaitom.com,DIRECT
 HOST-SUFFIX,mmtk-batch-previews.b-cdn.net,DIRECT
@@ -455,7 +460,6 @@ HOST-SUFFIX,nla.maimaitom.com,DIRECT
 HOST-SUFFIX,nnyy.la,DIRECT
 HOST-SUFFIX,novel.snssdk.com,DIRECT
 HOST-SUFFIX,obs.3688baihuo.com,DIRECT
-HOST-SUFFIX,okporntv.com,DIRECT
 HOST-SUFFIX,okteve.com,DIRECT
 HOST-SUFFIX,ottphoto.daoran.tv,DIRECT
 HOST-SUFFIX,oxax.tv,DIRECT
@@ -501,7 +505,6 @@ HOST-SUFFIX,php.doube.eu.org,DIRECT
 HOST-SUFFIX,pianku.api.mgtv.com,DIRECT
 HOST-SUFFIX,pic.5577.com,DIRECT
 HOST-SUFFIX,pic.cdn.drama.9ddm.com,DIRECT
-HOST-SUFFIX,pic.gyezbp.cn,DIRECT
 HOST-SUFFIX,pic.imgdb.cn,DIRECT
 HOST-SUFFIX,pic.rmb.bdstatic.com,DIRECT
 HOST-SUFFIX,pic.ry-pic.com,DIRECT
@@ -613,7 +616,6 @@ HOST-SUFFIX,thumb-cdn77.xvideos-cdn.com,DIRECT
 HOST-SUFFIX,thumb.live.mmcdn.com,DIRECT
 HOST-SUFFIX,thumbs-gcore.xvideos-cdn.com,DIRECT
 HOST-SUFFIX,thumbs.externulls.com,DIRECT
-HOST-SUFFIX,tju.bnmdquasi.cc,DIRECT
 HOST-SUFFIX,tp.spfcas.com,DIRECT
 HOST-SUFFIX,ts10.hj260302818.top,DIRECT
 HOST-SUFFIX,tuer.justpic01pt.com,DIRECT
@@ -732,6 +734,7 @@ HOST-SUFFIX,www.mtyy8.com,DIRECT
 HOST-SUFFIX,www.ntmsxy.com,DIRECT
 HOST-SUFFIX,www.qimao.com,DIRECT
 HOST-SUFFIX,www.qingting.fm,DIRECT
+HOST-SUFFIX,www.qsxy.top,DIRECT
 HOST-SUFFIX,www.quduwx.net,DIRECT
 HOST-SUFFIX,www.sorani.net,DIRECT
 HOST-SUFFIX,www.sudugu.org,DIRECT
