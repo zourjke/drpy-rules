@@ -1,6 +1,6 @@
 # drpy-node DIRECT (Clash/ClashMeta rule-provider)
-# Updated: 2026-12-21 04:09:14
-# Counts: DIRECT=698
+# Updated: 2026-12-22 04:09:34
+# Counts: DIRECT=697
 
 payload:
   - DOMAIN-SUFFIX,0img.hitv.com
@@ -151,6 +151,7 @@ payload:
   - DOMAIN-SUFFIX,d2huxeowqcrhxe.cloudfront.net
   - DOMAIN-SUFFIX,d2jgz4wrcczusu.cloudfront.net
   - DOMAIN-SUFFIX,d2tw9uw5rogvdw.cloudfront.net
+  - DOMAIN-SUFFIX,d2vhxvcmb0s63e.cloudfront.net
   - DOMAIN-SUFFIX,d2wexzpo1hxhi0.cloudfront.net
   - DOMAIN-SUFFIX,d30zcqlpvg6j0s.cloudfront.net
   - DOMAIN-SUFFIX,d34vyrelvmcjzt.cloudfront.net
@@ -199,12 +200,12 @@ payload:
   - DOMAIN-SUFFIX,gitee.com
   - DOMAIN-SUFFIX,github.com
   - DOMAIN-SUFFIX,h5.xxoo168.org
+  - DOMAIN-SUFFIX,h5.xxoox96.org
   - DOMAIN-SUFFIX,hd.kuktxu.com
   - DOMAIN-SUFFIX,hhmage.com
   - DOMAIN-SUFFIX,hit.bnmdquasi.cc
   - DOMAIN-SUFFIX,hktpwzsts.lkkwip.cn
   - DOMAIN-SUFFIX,hls.bgzzal.cn
-  - DOMAIN-SUFFIX,hlsapp.gyezbp.cn
   - DOMAIN-SUFFIX,hn.bfvvs.com
   - DOMAIN-SUFFIX,ho5hocdn1.b-cdn.net
   - DOMAIN-SUFFIX,hongguoduanju.com
@@ -321,6 +322,7 @@ payload:
   - DOMAIN-SUFFIX,log.snssdk.com
   - DOMAIN-SUFFIX,logo2.babyfirst.cc
   - DOMAIN-SUFFIX,long92.org
+  - DOMAIN-SUFFIX,lxtx.us.ci
   - DOMAIN-SUFFIX,m.360buyimg.com
   - DOMAIN-SUFFIX,m.caribbeancom.com
   - DOMAIN-SUFFIX,m.douyu.com
@@ -346,7 +348,6 @@ payload:
   - DOMAIN-SUFFIX,media-hls.sacfedge.com
   - DOMAIN-SUFFIX,meirentu.club
   - DOMAIN-SUFFIX,meizi5.com
-  - DOMAIN-SUFFIX,mjv015.com
   - DOMAIN-SUFFIX,mmbiz.qpic.cn
   - DOMAIN-SUFFIX,mmt.maimaitom.com
   - DOMAIN-SUFFIX,mmtk-batch-previews.b-cdn.net
@@ -364,7 +365,6 @@ payload:
   - DOMAIN-SUFFIX,nnyy.la
   - DOMAIN-SUFFIX,novel.snssdk.com
   - DOMAIN-SUFFIX,obs.3688baihuo.com
-  - DOMAIN-SUFFIX,okporntv.com
   - DOMAIN-SUFFIX,okteve.com
   - DOMAIN-SUFFIX,ottphoto.daoran.tv
   - DOMAIN-SUFFIX,oxax.tv
@@ -410,7 +410,6 @@ payload:
   - DOMAIN-SUFFIX,pianku.api.mgtv.com
   - DOMAIN-SUFFIX,pic.5577.com
   - DOMAIN-SUFFIX,pic.cdn.drama.9ddm.com
-  - DOMAIN-SUFFIX,pic.gyezbp.cn
   - DOMAIN-SUFFIX,pic.imgdb.cn
   - DOMAIN-SUFFIX,pic.rmb.bdstatic.com
   - DOMAIN-SUFFIX,pic.ry-pic.com
@@ -522,7 +521,6 @@ payload:
   - DOMAIN-SUFFIX,thumb.live.mmcdn.com
   - DOMAIN-SUFFIX,thumbs-gcore.xvideos-cdn.com
   - DOMAIN-SUFFIX,thumbs.externulls.com
-  - DOMAIN-SUFFIX,tju.bnmdquasi.cc
   - DOMAIN-SUFFIX,tp.spfcas.com
   - DOMAIN-SUFFIX,ts10.hj260302818.top
   - DOMAIN-SUFFIX,tuer.justpic01pt.com
@@ -641,6 +639,7 @@ payload:
   - DOMAIN-SUFFIX,www.ntmsxy.com
   - DOMAIN-SUFFIX,www.qimao.com
   - DOMAIN-SUFFIX,www.qingting.fm
+  - DOMAIN-SUFFIX,www.qsxy.top
   - DOMAIN-SUFFIX,www.quduwx.net
   - DOMAIN-SUFFIX,www.sorani.net
   - DOMAIN-SUFFIX,www.sudugu.org
