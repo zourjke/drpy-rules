@@ -1,6 +1,6 @@
 # drpy-node DIRECT (Clash/ClashMeta rule-provider)
-# Updated: 2026-12-22 04:09:34
-# Counts: DIRECT=697
+# Updated: 2026-12-23 04:12:03
+# Counts: DIRECT=696
 
 payload:
   - DOMAIN-SUFFIX,0img.hitv.com
@@ -83,7 +83,6 @@ payload:
   - DOMAIN-SUFFIX,api5-normal-sinfonlineb.fqnovel.com
   - DOMAIN-SUFFIX,apidd.spthgb.com
   - DOMAIN-SUFFIX,apinew.uozvr.com
-  - DOMAIN-SUFFIX,app-site.ecoliving168.com
   - DOMAIN-SUFFIX,app.whjzjx.cn
   - DOMAIN-SUFFIX,aqsmimg1654.sbs
   - DOMAIN-SUFFIX,aqsmimg3459.sbs
@@ -136,7 +135,6 @@ payload:
   - DOMAIN-SUFFIX,cdnimg.lzpipi.com
   - DOMAIN-SUFFIX,cdnr2.bahfn.cn
   - DOMAIN-SUFFIX,cdnsjp.jhtu168.top
-  - DOMAIN-SUFFIX,chaquo.com
   - DOMAIN-SUFFIX,citapa.com
   - DOMAIN-SUFFIX,cj.lianfaka.com
   - DOMAIN-SUFFIX,cjhecnimg.jiekrrj.cn
@@ -147,6 +145,7 @@ payload:
   - DOMAIN-SUFFIX,cors.eu.org
   - DOMAIN-SUFFIX,czskhb.com
   - DOMAIN-SUFFIX,d12m928oe7qtlf.cloudfront.net
+  - DOMAIN-SUFFIX,d1zge22wwdiv2c.cloudfront.net
   - DOMAIN-SUFFIX,d2g44ha76f4f11.cloudfront.net
   - DOMAIN-SUFFIX,d2huxeowqcrhxe.cloudfront.net
   - DOMAIN-SUFFIX,d2jgz4wrcczusu.cloudfront.net
@@ -161,13 +160,11 @@ payload:
   - DOMAIN-SUFFIX,dc.bz.mgtv.com
   - DOMAIN-SUFFIX,dcjrsb.com
   - DOMAIN-SUFFIX,dd-static.jd.com
-  - DOMAIN-SUFFIX,delivery.douyinpaly.com
   - DOMAIN-SUFFIX,desirewf.cc
   - DOMAIN-SUFFIX,dj.youlishipin.com
   - DOMAIN-SUFFIX,djadeljtela.mtkeji66.com
   - DOMAIN-SUFFIX,dns.alidns.com
   - DOMAIN-SUFFIX,doh.pub
-  - DOMAIN-SUFFIX,duoduosdf12223234334.top
   - DOMAIN-SUFFIX,dxulz50c2x0pp.cloudfront.net
   - DOMAIN-SUFFIX,dy.jszdzs.com
   - DOMAIN-SUFFIX,dy.stxbed.com
@@ -280,6 +277,7 @@ payload:
   - DOMAIN-SUFFIX,imgs.xiurenys.com
   - DOMAIN-SUFFIX,inews.gtimg.com
   - DOMAIN-SUFFIX,ipajx0.cc
+  - DOMAIN-SUFFIX,iqqab.com
   - DOMAIN-SUFFIX,iqqah.com
   - DOMAIN-SUFFIX,is1-ssl.mzstatic.com
   - DOMAIN-SUFFIX,j741f6c110b3cf.xyz
@@ -365,6 +363,7 @@ payload:
   - DOMAIN-SUFFIX,nnyy.la
   - DOMAIN-SUFFIX,novel.snssdk.com
   - DOMAIN-SUFFIX,obs.3688baihuo.com
+  - DOMAIN-SUFFIX,okporntv.com
   - DOMAIN-SUFFIX,okteve.com
   - DOMAIN-SUFFIX,ottphoto.daoran.tv
   - DOMAIN-SUFFIX,oxax.tv
@@ -521,6 +520,7 @@ payload:
   - DOMAIN-SUFFIX,thumb.live.mmcdn.com
   - DOMAIN-SUFFIX,thumbs-gcore.xvideos-cdn.com
   - DOMAIN-SUFFIX,thumbs.externulls.com
+  - DOMAIN-SUFFIX,tju.bnmdquasi.cc
   - DOMAIN-SUFFIX,tp.spfcas.com
   - DOMAIN-SUFFIX,ts10.hj260302818.top
   - DOMAIN-SUFFIX,tuer.justpic01pt.com
@@ -645,7 +645,6 @@ payload:
   - DOMAIN-SUFFIX,www.sudugu.org
   - DOMAIN-SUFFIX,www.suduguu.com
   - DOMAIN-SUFFIX,www.tuxiaobei.com
-  - DOMAIN-SUFFIX,www.twtvcdn.com
   - DOMAIN-SUFFIX,www.tyqyyw.com
   - DOMAIN-SUFFIX,www.uvod.tv
   - DOMAIN-SUFFIX,www.videosatservice.eu
