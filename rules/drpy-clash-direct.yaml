@@ -1,6 +1,6 @@
 # drpy-node DIRECT (Clash/ClashMeta rule-provider)
-# Updated: 2026-12-25 04:10:45
-# Counts: DIRECT=700
+# Updated: 2026-12-26 04:11:17
+# Counts: DIRECT=704
 
 payload:
   - DOMAIN-SUFFIX,0img.hitv.com
@@ -35,18 +35,19 @@ payload:
   - DOMAIN-SUFFIX,8u3m21v0.nspdh.com
   - DOMAIN-SUFFIX,8u3m21v0a.nspdh.com
   - DOMAIN-SUFFIX,911tanhua.com
-  - DOMAIN-SUFFIX,911tanhua.net
   - DOMAIN-SUFFIX,a.xjjkdfw4.sbs
   - DOMAIN-SUFFIX,ab.xjjkdfw4.sbs
+  - DOMAIN-SUFFIX,abyss.to
+  - DOMAIN-SUFFIX,abysscdn.com
   - DOMAIN-SUFFIX,acs.youku.com
   - DOMAIN-SUFFIX,adult-tv-channels.com
   - DOMAIN-SUFFIX,agency.bjidvlyog.com
+  - DOMAIN-SUFFIX,ahetxy.org
   - DOMAIN-SUFFIX,aigua.tv
   - DOMAIN-SUFFIX,aiimg.syyaann.com
   - DOMAIN-SUFFIX,aikanzy.com
   - DOMAIN-SUFFIX,ali-img.kaiyanapp.com
   - DOMAIN-SUFFIX,ali2.a.kwimgs.com
-  - DOMAIN-SUFFIX,alone.cmxzettb.com
   - DOMAIN-SUFFIX,alone.eeqvkpoh.cc
   - DOMAIN-SUFFIX,alter.tkxohouk.cc
   - DOMAIN-SUFFIX,api-bc.wtzw.com
@@ -90,10 +91,8 @@ payload:
   - DOMAIN-SUFFIX,aqsmimg4711.sbs
   - DOMAIN-SUFFIX,asdqzz.lkkwip.cn
   - DOMAIN-SUFFIX,asmrpleasure.com
-  - DOMAIN-SUFFIX,assign.p2vbviehb.cc
   - DOMAIN-SUFFIX,assure.tkxohouk.cc
   - DOMAIN-SUFFIX,astin-cowing.mushroomtrack.com
-  - DOMAIN-SUFFIX,attack.bjidvlyog.com
   - DOMAIN-SUFFIX,audio.bookan.com.cn
   - DOMAIN-SUFFIX,b23.tv
   - DOMAIN-SUFFIX,b59.p2vbviehb.cc
@@ -108,10 +107,12 @@ payload:
   - DOMAIN-SUFFIX,blog.csdn.net
   - DOMAIN-SUFFIX,board.p2vbviehb.cc
   - DOMAIN-SUFFIX,broken.tkxohouk.cc
+  - DOMAIN-SUFFIX,btprobe.fengxue556.ccwu.cc
   - DOMAIN-SUFFIX,bts-image.xyzcdn.net
   - DOMAIN-SUFFIX,bunny-wp-pullzone-evkkaifpq7.b-cdn.net
   - DOMAIN-SUFFIX,bunny-wp-pullzone-vmsonbke3o.b-cdn.net
   - DOMAIN-SUFFIX,bus.p2vbviehb.cc
+  - DOMAIN-SUFFIX,bysejikuar.com
   - DOMAIN-SUFFIX,c.surrit.com
   - DOMAIN-SUFFIX,c.y.qq.com
   - DOMAIN-SUFFIX,c0.jdbstatic.com
@@ -124,6 +125,7 @@ payload:
   - DOMAIN-SUFFIX,cdn-ng.net
   - DOMAIN-SUFFIX,cdn-vod-playlet.wtzw.com
   - DOMAIN-SUFFIX,cdn.hdcdn.store
+  - DOMAIN-SUFFIX,cdn.jsdelivr.net
   - DOMAIN-SUFFIX,cdn.lizhi.fm
   - DOMAIN-SUFFIX,cdn.qimao.com
   - DOMAIN-SUFFIX,cdn.uameta.ai
@@ -141,7 +143,6 @@ payload:
   - DOMAIN-SUFFIX,cjhecnimg.jiekrrj.cn
   - DOMAIN-SUFFIX,clasdddojigmdon.htadim.com
   - DOMAIN-SUFFIX,cllcfqlhyl.tpym263.cc
-  - DOMAIN-SUFFIX,cloudflare-dns.com
   - DOMAIN-SUFFIX,cmsyt.lyyytv.cn
   - DOMAIN-SUFFIX,cn.dzmanga.com
   - DOMAIN-SUFFIX,cors.eu.org
@@ -200,6 +201,7 @@ payload:
   - DOMAIN-SUFFIX,gitee.com
   - DOMAIN-SUFFIX,github.com
   - DOMAIN-SUFFIX,h5.xxoo168.org
+  - DOMAIN-SUFFIX,h5.xxoox96.org
   - DOMAIN-SUFFIX,hd.kuktxu.com
   - DOMAIN-SUFFIX,hhmage.com
   - DOMAIN-SUFFIX,hit.bnmdquasi.cc
@@ -212,9 +214,8 @@ payload:
   - DOMAIN-SUFFIX,honi-moly-yami.mushroomtrack.com
   - DOMAIN-SUFFIX,hot-box-gen.mushroomtrack.com
   - DOMAIN-SUFFIX,hs-live-cover.msstatic.com
+  - DOMAIN-SUFFIX,hsck.tv
   - DOMAIN-SUFFIX,huakui.com
-  - DOMAIN-SUFFIX,huangguoai.ai
-  - DOMAIN-SUFFIX,huangguoai.com
   - DOMAIN-SUFFIX,huangguoai.me
   - DOMAIN-SUFFIX,huawei-baidu-alibaba.henxihuan-ma.top
   - DOMAIN-SUFFIX,huyaimg.msstatic.com
@@ -290,6 +291,7 @@ payload:
   - DOMAIN-SUFFIX,javplayer.cc
   - DOMAIN-SUFFIX,javplaypro.cc
   - DOMAIN-SUFFIX,javranking.cc
+  - DOMAIN-SUFFIX,javryo.com
   - DOMAIN-SUFFIX,jdforrepam.com
   - DOMAIN-SUFFIX,jlu.ezgdtehh.com
   - DOMAIN-SUFFIX,jm92swf.s1002.xrea.com
@@ -321,6 +323,7 @@ payload:
   - DOMAIN-SUFFIX,lk1.supremejav.com
   - DOMAIN-SUFFIX,llsp2.洛阳it商城.com
   - DOMAIN-SUFFIX,log.snssdk.com
+  - DOMAIN-SUFFIX,log5-applog-lf.fqnovel.com
   - DOMAIN-SUFFIX,logo2.babyfirst.cc
   - DOMAIN-SUFFIX,long92.org
   - DOMAIN-SUFFIX,lxtx.us.ci
@@ -439,6 +442,7 @@ payload:
   - DOMAIN-SUFFIX,play.modujx17.com
   - DOMAIN-SUFFIX,play.phimgood.com
   - DOMAIN-SUFFIX,play.xluuss.com
+  - DOMAIN-SUFFIX,player.abyssplayer.com
   - DOMAIN-SUFFIX,pomo.mom
   - DOMAIN-SUFFIX,pppp.642p.com
   - DOMAIN-SUFFIX,proapi.115.com
@@ -455,7 +459,6 @@ payload:
   - DOMAIN-SUFFIX,qw.oolrvd.cn
   - DOMAIN-SUFFIX,r0hiexcmqu1o.cc
   - DOMAIN-SUFFIX,r2.xchina.download
-  - DOMAIN-SUFFIX,reading.snssdk.com
   - DOMAIN-SUFFIX,res1.ubestkid.com
   - DOMAIN-SUFFIX,resource-cdn.tuxiaobei.com
   - DOMAIN-SUFFIX,resvd.ubestkid.com
@@ -616,6 +619,7 @@ payload:
   - DOMAIN-SUFFIX,www.dyg123.net
   - DOMAIN-SUFFIX,www.free4kporn.com
   - DOMAIN-SUFFIX,www.fullhd.to
+  - DOMAIN-SUFFIX,www.giga-web.jp
   - DOMAIN-SUFFIX,www.guangyapan.com
   - DOMAIN-SUFFIX,www.hanju7.com
   - DOMAIN-SUFFIX,www.huya.com
@@ -659,9 +663,9 @@ payload:
   - DOMAIN-SUFFIX,www.xjjkdfw4.sbs
   - DOMAIN-SUFFIX,www.xn--wcv59z.com
   - DOMAIN-SUFFIX,www.xnhrsb.com
-  - DOMAIN-SUFFIX,www.yeguodj.com
   - DOMAIN-SUFFIX,www.ymvid.com
   - DOMAIN-SUFFIX,www.youku.com
+  - DOMAIN-SUFFIX,www.zen-pictures.net
   - DOMAIN-SUFFIX,www.zpcxb.com
   - DOMAIN-SUFFIX,wx2.sinaimg.cn
   - DOMAIN-SUFFIX,wzzqlm.erbaiwulaoge.com
