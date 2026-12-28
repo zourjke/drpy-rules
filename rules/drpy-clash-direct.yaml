@@ -1,6 +1,6 @@
 # drpy-node DIRECT (Clash/ClashMeta rule-provider)
-# Updated: 2026-12-28 04:09:24
-# Counts: DIRECT=707
+# Updated: 2026-12-29 04:09:28
+# Counts: DIRECT=705
 
 payload:
   - DOMAIN-SUFFIX,0img.hitv.com
@@ -115,7 +115,6 @@ payload:
   - DOMAIN-SUFFIX,bts-image.xyzcdn.net
   - DOMAIN-SUFFIX,bunny-wp-pullzone-evkkaifpq7.b-cdn.net
   - DOMAIN-SUFFIX,bunny-wp-pullzone-vmsonbke3o.b-cdn.net
-  - DOMAIN-SUFFIX,bus.p2vbviehb.cc
   - DOMAIN-SUFFIX,bysejikuar.com
   - DOMAIN-SUFFIX,c.surrit.com
   - DOMAIN-SUFFIX,c.y.qq.com
@@ -220,6 +219,7 @@ payload:
   - DOMAIN-SUFFIX,hs-live-cover.msstatic.com
   - DOMAIN-SUFFIX,hsck.tv
   - DOMAIN-SUFFIX,huakui.com
+  - DOMAIN-SUFFIX,huangguoai.com
   - DOMAIN-SUFFIX,huangguoai.me
   - DOMAIN-SUFFIX,huawei-baidu-alibaba.henxihuan-ma.top
   - DOMAIN-SUFFIX,huyaimg.msstatic.com
@@ -301,7 +301,6 @@ payload:
   - DOMAIN-SUFFIX,jm92swf.s1002.xrea.com
   - DOMAIN-SUFFIX,jpg.jsy666.xyz
   - DOMAIN-SUFFIX,jptt.tv
-  - DOMAIN-SUFFIX,jsnzkpg4.pages.dev
   - DOMAIN-SUFFIX,jsonxz.cszmys.com
   - DOMAIN-SUFFIX,jt.ximalaya.com
   - DOMAIN-SUFFIX,jxsnd2.vip
@@ -451,7 +450,6 @@ payload:
   - DOMAIN-SUFFIX,proapi.115.com
   - DOMAIN-SUFFIX,pullhw103.szier2.com
   - DOMAIN-SUFFIX,puui.qpic.cn
-  - DOMAIN-SUFFIX,pwa.yechaoapp.com
   - DOMAIN-SUFFIX,q0.itc.cn
   - DOMAIN-SUFFIX,q3.itc.cn
   - DOMAIN-SUFFIX,q4.itc.cn
