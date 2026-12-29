@@ -1,6 +1,6 @@
 # drpy-node DIRECT (Clash/ClashMeta rule-provider)
-# Updated: 2026-12-29 04:09:28
-# Counts: DIRECT=705
+# Updated: 2026-12-30 04:09:00
+# Counts: DIRECT=708
 
 payload:
   - DOMAIN-SUFFIX,0img.hitv.com
@@ -49,7 +49,6 @@ payload:
   - DOMAIN-SUFFIX,aikanzy.com
   - DOMAIN-SUFFIX,ali-img.kaiyanapp.com
   - DOMAIN-SUFFIX,ali2.a.kwimgs.com
-  - DOMAIN-SUFFIX,alone.cmxzettb.com
   - DOMAIN-SUFFIX,alone.eeqvkpoh.cc
   - DOMAIN-SUFFIX,alter.tkxohouk.cc
   - DOMAIN-SUFFIX,api-bc.wtzw.com
@@ -93,7 +92,6 @@ payload:
   - DOMAIN-SUFFIX,aqsmimg4711.sbs
   - DOMAIN-SUFFIX,asdqzz.lkkwip.cn
   - DOMAIN-SUFFIX,asmrpleasure.com
-  - DOMAIN-SUFFIX,assign.p2vbviehb.cc
   - DOMAIN-SUFFIX,assure.tkxohouk.cc
   - DOMAIN-SUFFIX,astin-cowing.mushroomtrack.com
   - DOMAIN-SUFFIX,attack.bjidvlyog.com
@@ -115,6 +113,7 @@ payload:
   - DOMAIN-SUFFIX,bts-image.xyzcdn.net
   - DOMAIN-SUFFIX,bunny-wp-pullzone-evkkaifpq7.b-cdn.net
   - DOMAIN-SUFFIX,bunny-wp-pullzone-vmsonbke3o.b-cdn.net
+  - DOMAIN-SUFFIX,bus.p2vbviehb.cc
   - DOMAIN-SUFFIX,bysejikuar.com
   - DOMAIN-SUFFIX,c.surrit.com
   - DOMAIN-SUFFIX,c.y.qq.com
@@ -300,7 +299,7 @@ payload:
   - DOMAIN-SUFFIX,jlu.ezgdtehh.com
   - DOMAIN-SUFFIX,jm92swf.s1002.xrea.com
   - DOMAIN-SUFFIX,jpg.jsy666.xyz
-  - DOMAIN-SUFFIX,jptt.tv
+  - DOMAIN-SUFFIX,jsnzkpg4.pages.dev
   - DOMAIN-SUFFIX,jsonxz.cszmys.com
   - DOMAIN-SUFFIX,jt.ximalaya.com
   - DOMAIN-SUFFIX,jxsnd2.vip
@@ -450,6 +449,7 @@ payload:
   - DOMAIN-SUFFIX,proapi.115.com
   - DOMAIN-SUFFIX,pullhw103.szier2.com
   - DOMAIN-SUFFIX,puui.qpic.cn
+  - DOMAIN-SUFFIX,pwa.yechaoapp.com
   - DOMAIN-SUFFIX,q0.itc.cn
   - DOMAIN-SUFFIX,q3.itc.cn
   - DOMAIN-SUFFIX,q4.itc.cn
@@ -664,6 +664,7 @@ payload:
   - DOMAIN-SUFFIX,www.xjjkdfw4.sbs
   - DOMAIN-SUFFIX,www.xn--wcv59z.com
   - DOMAIN-SUFFIX,www.xnhrsb.com
+  - DOMAIN-SUFFIX,www.yeguodj.com
   - DOMAIN-SUFFIX,www.ymvid.com
   - DOMAIN-SUFFIX,www.youku.com
   - DOMAIN-SUFFIX,www.zen-pictures.net
@@ -687,6 +688,8 @@ payload:
   - DOMAIN-SUFFIX,xmhk.7wzx9.com
   - DOMAIN-SUFFIX,xmu.ezgdtehh.com
   - DOMAIN-SUFFIX,xmu.gpcqqmsof.cc
+  - DOMAIN-SUFFIX,xqjzvcvt.top
+  - DOMAIN-SUFFIX,xrpm.eu.cc
   - DOMAIN-SUFFIX,xsayang.fun
   - DOMAIN-SUFFIX,xtoey0-1751-ppp.oss-accelerate.aliyuncs.com
   - DOMAIN-SUFFIX,xwang06.com
