@@ -1,6 +1,6 @@
 # drpy-node 源站分流规则 (QuantumultX)
-# 更新时间: 2026-12-30 04:09:00
-# 统计: DIRECT=708, PROXY=84
+# 更新时间: 2026-12-31 04:09:17
+# 统计: DIRECT=708, PROXY=83
 
 # 需要代理的域名
 HOST-SUFFIX,123av.com,PROXY
@@ -12,7 +12,6 @@ HOST-SUFFIX,91porn.com,PROXY
 HOST-SUFFIX,91porn01.cc,PROXY
 HOST-SUFFIX,91shenshi.com,PROXY
 HOST-SUFFIX,a.91kp.net,PROXY
-HOST-SUFFIX,alone.cmxzettb.com,PROXY
 HOST-SUFFIX,api.ok.ru,PROXY
 HOST-SUFFIX,api.xinlangapi.com,PROXY
 HOST-SUFFIX,api1.cszmys.com,PROXY
@@ -131,13 +130,13 @@ HOST-SUFFIX,abyss.to,DIRECT
 HOST-SUFFIX,abysscdn.com,DIRECT
 HOST-SUFFIX,acs.youku.com,DIRECT
 HOST-SUFFIX,adult-tv-channels.com,DIRECT
-HOST-SUFFIX,agency.bjidvlyog.com,DIRECT
 HOST-SUFFIX,ahetxy.org,DIRECT
 HOST-SUFFIX,aigua.tv,DIRECT
 HOST-SUFFIX,aiimg.syyaann.com,DIRECT
 HOST-SUFFIX,aikanzy.com,DIRECT
 HOST-SUFFIX,ali-img.kaiyanapp.com,DIRECT
 HOST-SUFFIX,ali2.a.kwimgs.com,DIRECT
+HOST-SUFFIX,alone.cmxzettb.com,DIRECT
 HOST-SUFFIX,alone.eeqvkpoh.cc,DIRECT
 HOST-SUFFIX,alter.tkxohouk.cc,DIRECT
 HOST-SUFFIX,api-bc.wtzw.com,DIRECT
@@ -181,6 +180,7 @@ HOST-SUFFIX,aqsmimg4710.sbs,DIRECT
 HOST-SUFFIX,aqsmimg4711.sbs,DIRECT
 HOST-SUFFIX,asdqzz.lkkwip.cn,DIRECT
 HOST-SUFFIX,asmrpleasure.com,DIRECT
+HOST-SUFFIX,assign.p2vbviehb.cc,DIRECT
 HOST-SUFFIX,assure.tkxohouk.cc,DIRECT
 HOST-SUFFIX,astin-cowing.mushroomtrack.com,DIRECT
 HOST-SUFFIX,attack.bjidvlyog.com,DIRECT
@@ -305,7 +305,6 @@ HOST-SUFFIX,hongniuzyimage.com,DIRECT
 HOST-SUFFIX,honi-moly-yami.mushroomtrack.com,DIRECT
 HOST-SUFFIX,hot-box-gen.mushroomtrack.com,DIRECT
 HOST-SUFFIX,hs-live-cover.msstatic.com,DIRECT
-HOST-SUFFIX,hsck.tv,DIRECT
 HOST-SUFFIX,huakui.com,DIRECT
 HOST-SUFFIX,huangguoai.com,DIRECT
 HOST-SUFFIX,huangguoai.me,DIRECT
