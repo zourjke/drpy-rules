@@ -1,5 +1,5 @@
 # drpy-node DIRECT (Clash/ClashMeta rule-provider)
-# Updated: 2026-12-30 04:09:00
+# Updated: 2026-12-31 04:09:17
 # Counts: DIRECT=708
 
 payload:
@@ -42,13 +42,13 @@ payload:
   - DOMAIN-SUFFIX,abysscdn.com
   - DOMAIN-SUFFIX,acs.youku.com
   - DOMAIN-SUFFIX,adult-tv-channels.com
-  - DOMAIN-SUFFIX,agency.bjidvlyog.com
   - DOMAIN-SUFFIX,ahetxy.org
   - DOMAIN-SUFFIX,aigua.tv
   - DOMAIN-SUFFIX,aiimg.syyaann.com
   - DOMAIN-SUFFIX,aikanzy.com
   - DOMAIN-SUFFIX,ali-img.kaiyanapp.com
   - DOMAIN-SUFFIX,ali2.a.kwimgs.com
+  - DOMAIN-SUFFIX,alone.cmxzettb.com
   - DOMAIN-SUFFIX,alone.eeqvkpoh.cc
   - DOMAIN-SUFFIX,alter.tkxohouk.cc
   - DOMAIN-SUFFIX,api-bc.wtzw.com
@@ -92,6 +92,7 @@ payload:
   - DOMAIN-SUFFIX,aqsmimg4711.sbs
   - DOMAIN-SUFFIX,asdqzz.lkkwip.cn
   - DOMAIN-SUFFIX,asmrpleasure.com
+  - DOMAIN-SUFFIX,assign.p2vbviehb.cc
   - DOMAIN-SUFFIX,assure.tkxohouk.cc
   - DOMAIN-SUFFIX,astin-cowing.mushroomtrack.com
   - DOMAIN-SUFFIX,attack.bjidvlyog.com
@@ -216,7 +217,6 @@ payload:
   - DOMAIN-SUFFIX,honi-moly-yami.mushroomtrack.com
   - DOMAIN-SUFFIX,hot-box-gen.mushroomtrack.com
   - DOMAIN-SUFFIX,hs-live-cover.msstatic.com
-  - DOMAIN-SUFFIX,hsck.tv
   - DOMAIN-SUFFIX,huakui.com
   - DOMAIN-SUFFIX,huangguoai.com
   - DOMAIN-SUFFIX,huangguoai.me
