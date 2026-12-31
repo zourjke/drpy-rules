@@ -1,6 +1,6 @@
 # drpy-node DIRECT (Clash/ClashMeta rule-provider)
-# Updated: 2026-12-31 04:09:17
-# Counts: DIRECT=708
+# Updated: 2027-01-01 04:09:36
+# Counts: DIRECT=702
 
 payload:
   - DOMAIN-SUFFIX,0img.hitv.com
@@ -42,6 +42,7 @@ payload:
   - DOMAIN-SUFFIX,abysscdn.com
   - DOMAIN-SUFFIX,acs.youku.com
   - DOMAIN-SUFFIX,adult-tv-channels.com
+  - DOMAIN-SUFFIX,agency.bjidvlyog.com
   - DOMAIN-SUFFIX,ahetxy.org
   - DOMAIN-SUFFIX,aigua.tv
   - DOMAIN-SUFFIX,aiimg.syyaann.com
@@ -72,7 +73,6 @@ payload:
   - DOMAIN-SUFFIX,api.march24168.online
   - DOMAIN-SUFFIX,api.nn.ci
   - DOMAIN-SUFFIX,api.rmedphk.com
-  - DOMAIN-SUFFIX,api.sorani.cc
   - DOMAIN-SUFFIX,api.tmdb.org
   - DOMAIN-SUFFIX,api.umygrx3.com
   - DOMAIN-SUFFIX,api.w32z7vtd.com
@@ -203,8 +203,6 @@ payload:
   - DOMAIN-SUFFIX,gimg0.baidu.com
   - DOMAIN-SUFFIX,gitee.com
   - DOMAIN-SUFFIX,github.com
-  - DOMAIN-SUFFIX,h5.xxoo168.org
-  - DOMAIN-SUFFIX,h5.xxoox96.org
   - DOMAIN-SUFFIX,hd.kuktxu.com
   - DOMAIN-SUFFIX,hhmage.com
   - DOMAIN-SUFFIX,hit.bnmdquasi.cc
@@ -218,7 +216,6 @@ payload:
   - DOMAIN-SUFFIX,hot-box-gen.mushroomtrack.com
   - DOMAIN-SUFFIX,hs-live-cover.msstatic.com
   - DOMAIN-SUFFIX,huakui.com
-  - DOMAIN-SUFFIX,huangguoai.com
   - DOMAIN-SUFFIX,huangguoai.me
   - DOMAIN-SUFFIX,huawei-baidu-alibaba.henxihuan-ma.top
   - DOMAIN-SUFFIX,huyaimg.msstatic.com
@@ -288,7 +285,6 @@ payload:
   - DOMAIN-SUFFIX,iqqah.com
   - DOMAIN-SUFFIX,is1-ssl.mzstatic.com
   - DOMAIN-SUFFIX,j741f6c110b3cf.xyz
-  - DOMAIN-SUFFIX,j818754ac1fdc8.xyz
   - DOMAIN-SUFFIX,j8789198fa66b8.xyz
   - DOMAIN-SUFFIX,jav.place
   - DOMAIN-SUFFIX,javplayer.cc
@@ -605,8 +601,6 @@ payload:
   - DOMAIN-SUFFIX,www.88xsp85.com
   - DOMAIN-SUFFIX,www.998pian.com
   - DOMAIN-SUFFIX,www.99jj28.com
-  - DOMAIN-SUFFIX,www.99jj30.com
-  - DOMAIN-SUFFIX,www.99jj37.com
   - DOMAIN-SUFFIX,www.9hanju.com
   - DOMAIN-SUFFIX,www.baidu.com
   - DOMAIN-SUFFIX,www.bilibili.com
@@ -623,6 +617,7 @@ payload:
   - DOMAIN-SUFFIX,www.giga-web.jp
   - DOMAIN-SUFFIX,www.guangyapan.com
   - DOMAIN-SUFFIX,www.hanju7.com
+  - DOMAIN-SUFFIX,www.ho5ho.com
   - DOMAIN-SUFFIX,www.huya.com
   - DOMAIN-SUFFIX,www.i275.com
   - DOMAIN-SUFFIX,www.imgzy360.com
@@ -649,7 +644,6 @@ payload:
   - DOMAIN-SUFFIX,www.qingting.fm
   - DOMAIN-SUFFIX,www.qsxy.top
   - DOMAIN-SUFFIX,www.quduwx.net
-  - DOMAIN-SUFFIX,www.sorani.net
   - DOMAIN-SUFFIX,www.sudugu.org
   - DOMAIN-SUFFIX,www.suduguu.com
   - DOMAIN-SUFFIX,www.tuxiaobei.com
