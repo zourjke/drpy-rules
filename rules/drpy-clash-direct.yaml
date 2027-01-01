@@ -1,6 +1,6 @@
 # drpy-node DIRECT (Clash/ClashMeta rule-provider)
-# Updated: 2027-01-01 04:09:36
-# Counts: DIRECT=702
+# Updated: 2027-01-02 04:09:47
+# Counts: DIRECT=701
 
 payload:
   - DOMAIN-SUFFIX,0img.hitv.com
@@ -73,6 +73,7 @@ payload:
   - DOMAIN-SUFFIX,api.march24168.online
   - DOMAIN-SUFFIX,api.nn.ci
   - DOMAIN-SUFFIX,api.rmedphk.com
+  - DOMAIN-SUFFIX,api.sorani.cc
   - DOMAIN-SUFFIX,api.tmdb.org
   - DOMAIN-SUFFIX,api.umygrx3.com
   - DOMAIN-SUFFIX,api.w32z7vtd.com
@@ -617,7 +618,6 @@ payload:
   - DOMAIN-SUFFIX,www.giga-web.jp
   - DOMAIN-SUFFIX,www.guangyapan.com
   - DOMAIN-SUFFIX,www.hanju7.com
-  - DOMAIN-SUFFIX,www.ho5ho.com
   - DOMAIN-SUFFIX,www.huya.com
   - DOMAIN-SUFFIX,www.i275.com
   - DOMAIN-SUFFIX,www.imgzy360.com
@@ -642,8 +642,8 @@ payload:
   - DOMAIN-SUFFIX,www.ntmsxy.com
   - DOMAIN-SUFFIX,www.qimao.com
   - DOMAIN-SUFFIX,www.qingting.fm
-  - DOMAIN-SUFFIX,www.qsxy.top
   - DOMAIN-SUFFIX,www.quduwx.net
+  - DOMAIN-SUFFIX,www.sorani.net
   - DOMAIN-SUFFIX,www.sudugu.org
   - DOMAIN-SUFFIX,www.suduguu.com
   - DOMAIN-SUFFIX,www.tuxiaobei.com
@@ -658,7 +658,6 @@ payload:
   - DOMAIN-SUFFIX,www.xjjkdfw4.sbs
   - DOMAIN-SUFFIX,www.xn--wcv59z.com
   - DOMAIN-SUFFIX,www.xnhrsb.com
-  - DOMAIN-SUFFIX,www.yeguodj.com
   - DOMAIN-SUFFIX,www.ymvid.com
   - DOMAIN-SUFFIX,www.youku.com
   - DOMAIN-SUFFIX,www.zen-pictures.net
